@@ -5,8 +5,39 @@
     <link>https://olanlive.github.io/revue-audio-video/</link>
     <description>Veille logiciels, solutions et add-ons audio &amp; vidéo — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Catavan 0.3.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-11-29-catavan-0-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-11-29-catavan-0-3-0</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Le fork Kdenlive façon VEGAS (vu en 0.2.0 le 6 nov) libère l’ordre des pistes audio et vidéo, crée seul les pistes audio d’une vidéo multipiste au dépôt, et garde les clips groupés synchronisés en Auto Ripple. 0.3.0 (28 nov), Linux uniquement.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>mlt</category>
+      <category>beta</category>
+    </item>
+    <item>
+      <title>Concat 0.2.13</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-11-29-concat-0-2-13</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-11-29-concat-0-2-13</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Le monteur libre façon CapCut ajoute 22 effets, transitions et flashs (glitch, VHS, vieux film, luma wipe…), une app Android repensée pour le téléphone, et reprend un export interrompu là où il s’était arrêté. 0.2.13 (27 nov).</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>beta</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>PerspectiveDrift</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-11-29-perspectivedrift</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-11-29-perspectivedrift</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Plugin OpenFX payant (achat unique, Mac uniquement) pour DaVinci Resolve : on trace deux lignes sur les arêtes d’un bâtiment dans le viewer et la perspective se redresse, avec recadrage auto et rendu Metal en temps réel. Testé sur Resolve Studio 21.</description>
+      <category>payant</category>
+      <category>etalonnage</category>
+    </item>
     <item>
       <title>Kinoklip 1.15.0</title>
       <link>https://olanlive.github.io/revue-audio-video/#2026-11-27-kinoklip-1-15-0</link>
@@ -1063,37 +1094,6 @@
       <category>freemium</category>
       <category>audio</category>
       <category>plugin-audio</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>Formator 1.0.0</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-18-formator-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-18-formator-1-0-0</guid>
-      <pubDate>Sun, 18 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Synthé wavetable gratuit bâti sur le cœur du soviétique Formanta P432 (ondes et presets de sa ROM repris bit à bit), enrichi d’oscillateurs, éditeur d’ondes, filtres et effets. VST3 et standalone sous Linux, VST2/VST3 sous Windows.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-    </item>
-    <item>
-      <title>Pointless Audio : 6 plugins gratuits</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-18-pointless-audio-6-plugins-gratuits</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-18-pointless-audio-6-plugins-gratuits</guid>
-      <pubDate>Sun, 18 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Tout le catalogue Pointless Audio est gratuit jusqu’au 25 octobre : tranche cassette 4 pistes de 1987, delay BBD, ressorts jouables à la souris, orgue combo, tranche à lampe… des émulations qui modélisent l’usure plutôt que la machine neuve. VST3/AU/CLAP, macOS et Windows.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-    </item>
-    <item>
-      <title>FilmCraft 0.8.0</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-17-filmcraft-0-8-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-17-filmcraft-0-8-0</guid>
-      <pubDate>Sat, 17 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Reprise libre (MIT/Apache) du workflow Premiere Pro, en pur Rust : montage, panneau façon Lumetri, mixage, échanges AAF/FCPXML et 650+ commandes pilotables en CLI ou via un serveur MCP. La 0.8.0 (14 oct) ajoute l’export audio 32 bits ; projet jeune.</description>
-      <category>open-source</category>
-      <category>montage</category>
-      <category>etalonnage</category>
       <category>multiplateforme</category>
     </item>
   </channel>

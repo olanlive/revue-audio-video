@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-11-29",
+    "name": "Catavan 0.3.0",
+    "name_en": "Catavan 0.3.0",
+    "summary": "Le fork Kdenlive façon VEGAS (vu en 0.2.0 le 6 nov) libère l’ordre des pistes audio et vidéo, crée seul les pistes audio d’une vidéo multipiste au dépôt, et garde les clips groupés synchronisés en Auto Ripple. 0.3.0 (28 nov), Linux uniquement.",
+    "summary_en": "The VEGAS-style Kdenlive fork (seen as 0.2.0 on Nov 6) lets audio and video tracks sit in any order, creates audio tracks for multi-stream videos on drop, and keeps grouped clips in sync with Auto Ripple. 0.3.0 (Nov 28), Linux only.",
+    "url": "https://github.com/Matheus290/Catavan",
+    "tags": [
+      "open-source",
+      "montage",
+      "mlt",
+      "beta"
+    ],
+    "source": {
+      "label": "Release GitHub — Matheus290/Catavan v0.3.0",
+      "label_en": "GitHub release — Matheus290/Catavan v0.3.0",
+      "url": "https://github.com/Matheus290/Catavan/releases/tag/v0.3.0"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "name": "Concat 0.2.13",
+    "name_en": "Concat 0.2.13",
+    "summary": "Le monteur libre façon CapCut ajoute 22 effets, transitions et flashs (glitch, VHS, vieux film, luma wipe…), une app Android repensée pour le téléphone, et reprend un export interrompu là où il s’était arrêté. 0.2.13 (27 nov).",
+    "summary_en": "The free CapCut-style editor adds 22 effects, transitions and flashes (glitch, VHS, old film, luma wipe…), an Android app rebuilt for phones, and resumes an interrupted export where it stopped. 0.2.13 (Nov 27).",
+    "url": "https://concatapp.com",
+    "tags": [
+      "open-source",
+      "montage",
+      "beta",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Release GitHub — jub0t/concat v0.2.13",
+      "label_en": "GitHub release — jub0t/concat v0.2.13",
+      "url": "https://github.com/jub0t/concat/releases/tag/v0.2.13"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "name": "PerspectiveDrift",
+    "name_en": "PerspectiveDrift",
+    "summary": "Plugin OpenFX payant (achat unique, Mac uniquement) pour DaVinci Resolve : on trace deux lignes sur les arêtes d’un bâtiment dans le viewer et la perspective se redresse, avec recadrage auto et rendu Metal en temps réel. Testé sur Resolve Studio 21.",
+    "summary_en": "A paid OpenFX plugin (one-time purchase, Mac only) for DaVinci Resolve: draw two lines along a building’s edges in the viewer and the perspective straightens itself, with auto crop and real-time Metal rendering. Tested on Resolve Studio 21.",
+    "url": "https://driftgrain.app/perspectivedrift",
+    "tags": [
+      "payant",
+      "etalonnage"
+    ],
+    "source": {
+      "label": "Digital Production — PerspectiveDrift: Buildings with a sense of verticality",
+      "label_en": "Digital Production — PerspectiveDrift: Buildings with a sense of verticality",
+      "url": "https://digitalproduction.com/2026/11/26/perspectivedrift-davinci-resolve/"
+    }
+  },
+  {
     "date": "2026-11-27",
     "name": "Kinoklip 1.15.0",
     "name_en": "Kinoklip 1.15.0",

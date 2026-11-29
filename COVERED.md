@@ -7,6 +7,9 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-11-29 | Catavan 0.3.0 | open-source, montage, mlt, beta | https://github.com/Matheus290/Catavan | https://olanlive.github.io/revue-audio-video/#2026-11-29-catavan-0-3-0 |
+| 2026-11-29 | Concat 0.2.13 | open-source, montage, beta, multiplateforme | https://concatapp.com | https://olanlive.github.io/revue-audio-video/#2026-11-29-concat-0-2-13 |
+| 2026-11-29 | PerspectiveDrift | payant, etalonnage | https://driftgrain.app/perspectivedrift | https://olanlive.github.io/revue-audio-video/#2026-11-29-perspectivedrift |
 | 2026-11-27 | Kinoklip 1.15.0 | open-source, montage, etalonnage | https://seniormatt.github.io/kinoklip/ | https://olanlive.github.io/revue-audio-video/#2026-11-27-kinoklip-1-15-0 |
 | 2026-11-27 | OpenScreen 2.4.0 | open-source, captation, montage, multiplateforme | https://getopenscreen.com/ | https://olanlive.github.io/revue-audio-video/#2026-11-27-openscreen-2-4-0 |
 | 2026-11-25 | Kinoklip 1.14.1 | open-source, montage, etalonnage | https://seniormatt.github.io/kinoklip/ | https://olanlive.github.io/revue-audio-video/#2026-11-25-kinoklip-1-14-1 |
