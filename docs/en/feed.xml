@@ -5,8 +5,20 @@
     <link>https://olanlive.github.io/revue-audio-video/en/</link>
     <description>Software, solutions and add-ons for audio &amp; video — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Videomass 6.1.30</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-01-videomass-6-1-30</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-01-videomass-6-1-30</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free and open-source FFmpeg GUI for conversions, trimming, audio normalization and still images. 6.1.30 (Nov 28) moves all previews onto one timeline with a rebuilt, lighter and smoother graphics engine, better waveforms and audio track selection.</description>
+      <category>open-source</category>
+      <category>encodage</category>
+      <category>ffmpeg</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
     <item>
       <title>Catavan 0.3.0</title>
       <link>https://olanlive.github.io/revue-audio-video/en/#2026-11-29-catavan-0-3-0</link>
@@ -1084,17 +1096,6 @@
       <category>montage</category>
       <category>mlt</category>
       <category>beta</category>
-    </item>
-    <item>
-      <title>Aeons Light EQ 2.0.0 (Harmonic EQ)</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-18-aeons-light-eq-2-0-0-harmonic-eq</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-18-aeons-light-eq-2-0-0-harmonic-eq</guid>
-      <pubDate>Sun, 18 Oct 2026 09:00:00 +0200</pubDate>
-      <description>An EQ whose 8 bands follow the note’s pitch and harmonics in real time (audio, MIDI or sidechain), shaping a moving vocal or bass line without automation. Native Linux VST3/CLAP; full version free with a countdown screen, $25 license on sale.</description>
-      <category>freemium</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-      <category>multiplateforme</category>
     </item>
   </channel>
 </rss>

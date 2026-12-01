@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-01",
+    "name": "Videomass 6.1.30",
+    "name_en": "Videomass 6.1.30",
+    "summary": "Interface graphique libre pour FFmpeg : conversions, découpe, normalisation audio, images fixes. La 6.1.30 (28 nov) regroupe toutes les prévisualisations sur une timeline au moteur graphique refait, plus fluide et légère, avec forme d’onde améliorée et choix de la piste audio.",
+    "summary_en": "Free and open-source FFmpeg GUI for conversions, trimming, audio normalization and still images. 6.1.30 (Nov 28) moves all previews onto one timeline with a rebuilt, lighter and smoother graphics engine, better waveforms and audio track selection.",
+    "url": "https://jeanslack.github.io/Videomass/",
+    "tags": [
+      "open-source",
+      "encodage",
+      "ffmpeg",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Neowin — Videomass 6.1.30",
+      "label_en": "Neowin — Videomass 6.1.30",
+      "url": "https://www.neowin.net/software/videomass/"
+    }
+  },
+  {
     "date": "2026-11-29",
     "name": "Catavan 0.3.0",
     "name_en": "Catavan 0.3.0",

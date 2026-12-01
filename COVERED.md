@@ -7,6 +7,7 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-01 | Videomass 6.1.30 | open-source, encodage, ffmpeg, gui, multiplateforme | https://jeanslack.github.io/Videomass/ | https://olanlive.github.io/revue-audio-video/#2026-12-01-videomass-6-1-30 |
 | 2026-11-29 | Catavan 0.3.0 | open-source, montage, mlt, beta | https://github.com/Matheus290/Catavan | https://olanlive.github.io/revue-audio-video/#2026-11-29-catavan-0-3-0 |
 | 2026-11-29 | Concat 0.2.13 | open-source, montage, beta, multiplateforme | https://concatapp.com | https://olanlive.github.io/revue-audio-video/#2026-11-29-concat-0-2-13 |
 | 2026-11-29 | PerspectiveDrift | payant, etalonnage | https://driftgrain.app/perspectivedrift | https://olanlive.github.io/revue-audio-video/#2026-11-29-perspectivedrift |
