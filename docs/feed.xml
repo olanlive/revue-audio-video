@@ -5,8 +5,18 @@
     <link>https://olanlive.github.io/revue-audio-video/</link>
     <description>Veille logiciels, solutions et add-ons audio &amp; vidéo — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FrameTrellis 1.6.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-03-frametrellis-1-6-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-03-frametrellis-1-6-0</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Monteur vidéo libre (GPL-3.0, Qt 6 + MLT + FFmpeg). La 1.6.0 (1er déc) ajoute une revue de timeline qui repère trous, médias manquants ou modifiés (rapport HTML/JSON), des points de sauvegarde comparables et des projets « portables » qui embarquent leurs médias.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>mlt</category>
+    </item>
     <item>
       <title>Videomass 6.1.30</title>
       <link>https://olanlive.github.io/revue-audio-video/#2026-12-01-videomass-6-1-30</link>
@@ -1084,17 +1094,6 @@
       <category>open-source</category>
       <category>audio</category>
       <category>plugin-audio</category>
-      <category>beta</category>
-    </item>
-    <item>
-      <title>Kdenlive 26.11.70 (préversion 26.12)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-18-kdenlive-26-11-70-preversion-26-12</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-18-kdenlive-26-11-70-preversion-26-12</guid>
-      <pubDate>Sun, 18 Oct 2026 09:00:00 +0200</pubDate>
-      <description>L’équipe Kdenlive appelle à tester (16 oct) deux nouveautés de la 26.12 : chemins relatifs dans les projets, pour déplacer un montage entre disques, OS ou partages réseau sans médias perdus, et plusieurs styles de police dans un même bloc de l’éditeur de titres.</description>
-      <category>open-source</category>
-      <category>montage</category>
-      <category>mlt</category>
       <category>beta</category>
     </item>
   </channel>

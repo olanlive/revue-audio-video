@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "name": "FrameTrellis 1.6.0",
+    "name_en": "FrameTrellis 1.6.0",
+    "summary": "Monteur vidéo libre (GPL-3.0, Qt 6 + MLT + FFmpeg). La 1.6.0 (1er déc) ajoute une revue de timeline qui repère trous, médias manquants ou modifiés (rapport HTML/JSON), des points de sauvegarde comparables et des projets « portables » qui embarquent leurs médias.",
+    "summary_en": "Free video editor (GPL-3.0, Qt 6 + MLT + FFmpeg). 1.6.0 (Dec 1) adds a Timeline Review that flags gaps and missing or changed media (HTML/JSON reports), comparable project checkpoints and portable project bundles that carry their media.",
+    "url": "https://sanskarin.github.io/frametrellis/",
+    "tags": [
+      "open-source",
+      "montage",
+      "mlt"
+    ],
+    "source": {
+      "label": "Release GitHub — sanskarIN/frametrellis v1.6.0",
+      "label_en": "GitHub release — sanskarIN/frametrellis v1.6.0",
+      "url": "https://github.com/sanskarIN/frametrellis/releases/tag/v1.6.0"
+    }
+  },
+  {
     "date": "2026-12-01",
     "name": "Videomass 6.1.30",
     "name_en": "Videomass 6.1.30",
