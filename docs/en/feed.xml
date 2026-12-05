@@ -5,8 +5,40 @@
     <link>https://olanlive.github.io/revue-audio-video/en/</link>
     <description>Software, solutions and add-ons for audio &amp; video — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OBS Studio 33.1 beta 1</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-05-obs-studio-33-1-beta-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-05-obs-studio-33-1-beta-1</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>OBS 33.1's first beta (Dec 4) adds two long-awaited features: VST3 audio filters and ASIO device support on Windows, so you can plug your pro plugins and audio interfaces straight into your capture setup.</description>
+      <category>open-source</category>
+      <category>captation</category>
+      <category>streaming</category>
+      <category>beta</category>
+    </item>
+    <item>
+      <title>Kdenlive — “Direct the future” 2027 campaign</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-05-kdenlive-campagne-direct-the-future-2027</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-05-kdenlive-campagne-direct-the-future-2027</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Kdenlive launches a new fundraiser (run by KDE e.V.) for 2027: effect stack and monitor redesign, 10/12-bit color, a full GPU pipeline, plus stretch goals for audio routing, collaborative editing and LV2/VST plugins.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>mlt</category>
+    </item>
+    <item>
+      <title>PitchNet 1.0.2</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-05-pitchnet-1-0-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-05-pitchnet-1-0-2</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A free, open-source pitch editor (AGPL-3.0, derived from HachiTune) as a standalone app and VST3/AU plugin: neural pitch detection, AI resynthesis and, above all, polyphonic editing to retune a single note inside a chord.</description>
+      <category>open-source</category>
+      <category>ia</category>
+      <category>audio</category>
+      <category>plugin-audio</category>
+    </item>
     <item>
       <title>FrameTrellis 1.6.0</title>
       <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-03-frametrellis-1-6-0</link>
@@ -1062,39 +1094,6 @@
       <category>ia</category>
       <category>beta</category>
       <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>SoundCraft 0.8.0</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-19-soundcraft-0-8-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-19-soundcraft-0-8-0</guid>
-      <pubDate>Mon, 19 Oct 2026 09:00:00 +0200</pubDate>
-      <description>A free DAW (Apache-2.0) in Rust following the Pro Tools workflow, Edit and Mix windows, with CLAP/VST3/AU plugins, automation, MIDI, up to 9.1.6 surround and a picture track to sync sound to video. Linux, macOS, Windows, FreeBSD and browser; 0.8.0 out Oct 18.</description>
-      <category>open-source</category>
-      <category>audio</category>
-      <category>daw</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>TDR Nova 2.2.3</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-19-tdr-nova-2-2-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-19-tdr-nova-2-2-3</guid>
-      <pubDate>Mon, 19 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Tokyo Dawn Labs’ free dynamic EQ, a mixing staple, reaches 2.2.3 with a native Linux build (x86-64 archive) and a fix for right-click in DaVinci Resolve. The GE edition stays paid.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>StageRig 0.1.75</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-19-stagerig-0-1-75</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-19-stagerig-0-1-75</guid>
-      <pubDate>Mon, 19 Oct 2026 09:00:00 +0200</pubDate>
-      <description>A free (GPL-3.0) live plugin host for Linux: one program per sound, switched from the keyboard, a footswitch or a tablet that mirrors and drives each plugin’s own GUI in the browser, no app to install. A very young project (.deb/.rpm).</description>
-      <category>open-source</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-      <category>beta</category>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,9 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-05 | OBS Studio 33.1 bêta 1 | open-source, captation, streaming, beta | https://obsproject.com/ | https://olanlive.github.io/revue-audio-video/#2026-12-05-obs-studio-33-1-beta-1 |
+| 2026-12-05 | Kdenlive — campagne « Direct the future » 2027 | open-source, montage, mlt | https://kdenlive.org/fund/ | https://olanlive.github.io/revue-audio-video/#2026-12-05-kdenlive-campagne-direct-the-future-2027 |
+| 2026-12-05 | PitchNet 1.0.2 | open-source, ia, audio, plugin-audio | https://github.com/SessionLoops/PitchNet | https://olanlive.github.io/revue-audio-video/#2026-12-05-pitchnet-1-0-2 |
 | 2026-12-03 | FrameTrellis 1.6.0 | open-source, montage, mlt | https://sanskarin.github.io/frametrellis/ | https://olanlive.github.io/revue-audio-video/#2026-12-03-frametrellis-1-6-0 |
 | 2026-12-01 | Videomass 6.1.30 | open-source, encodage, ffmpeg, gui, multiplateforme | https://jeanslack.github.io/Videomass/ | https://olanlive.github.io/revue-audio-video/#2026-12-01-videomass-6-1-30 |
 | 2026-11-29 | Catavan 0.3.0 | open-source, montage, mlt, beta | https://github.com/Matheus290/Catavan | https://olanlive.github.io/revue-audio-video/#2026-11-29-catavan-0-3-0 |

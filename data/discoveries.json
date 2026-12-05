@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-05",
+    "name": "OBS Studio 33.1 bêta 1",
+    "name_en": "OBS Studio 33.1 beta 1",
+    "summary": "La première bêta d’OBS 33.1 (4 déc) ajoute deux nouveautés très attendues : les filtres audio VST3 et la prise en charge des interfaces ASIO sous Windows, pour brancher directement ses plugins et cartes son pro dans la captation.",
+    "summary_en": "OBS 33.1's first beta (Dec 4) adds two long-awaited features: VST3 audio filters and ASIO device support on Windows, so you can plug your pro plugins and audio interfaces straight into your capture setup.",
+    "url": "https://obsproject.com/",
+    "tags": [
+      "open-source",
+      "captation",
+      "streaming",
+      "beta"
+    ],
+    "source": {
+      "label": "Release GitHub — obsproject/obs-studio 33.1.0-beta1",
+      "label_en": "GitHub release — obsproject/obs-studio 33.1.0-beta1",
+      "url": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Kdenlive — campagne « Direct the future » 2027",
+    "name_en": "Kdenlive — “Direct the future” 2027 campaign",
+    "summary": "Kdenlive lance une nouvelle levée de fonds (gérée par KDE e.V.) pour 2027 : refonte de la pile d’effets et des moniteurs, couleur 10/12 bits, pipeline entièrement GPU, et en objectifs bonus routage audio, montage collaboratif et plugins LV2/VST.",
+    "summary_en": "Kdenlive launches a new fundraiser (run by KDE e.V.) for 2027: effect stack and monitor redesign, 10/12-bit color, a full GPU pipeline, plus stretch goals for audio routing, collaborative editing and LV2/VST plugins.",
+    "url": "https://kdenlive.org/fund/",
+    "tags": [
+      "open-source",
+      "montage",
+      "mlt"
+    ],
+    "source": {
+      "label": "Mastodon — @unfa@mastodon.social",
+      "label_en": "Mastodon — @unfa@mastodon.social",
+      "url": "https://mastodon.social/@unfa/117730098950875075"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "PitchNet 1.0.2",
+    "name_en": "PitchNet 1.0.2",
+    "summary": "Éditeur de hauteur libre (AGPL-3.0, dérivé de HachiTune) en appli autonome et plugin VST3/AU : détection neuronale, resynthèse IA, et surtout édition polyphonique pour retoucher une note isolée dans un accord.",
+    "summary_en": "A free, open-source pitch editor (AGPL-3.0, derived from HachiTune) as a standalone app and VST3/AU plugin: neural pitch detection, AI resynthesis and, above all, polyphonic editing to retune a single note inside a chord.",
+    "url": "https://github.com/SessionLoops/PitchNet",
+    "tags": [
+      "open-source",
+      "ia",
+      "audio",
+      "plugin-audio"
+    ],
+    "source": {
+      "label": "Rekkerd — FREE: PitchNet open-source pitch editor",
+      "label_en": "Rekkerd — FREE: PitchNet open-source pitch editor",
+      "url": "https://rekkerd.org/free-pitchnet-open-source-pitch-editor-by-session-loops/"
+    }
+  },
+  {
     "date": "2026-12-03",
     "name": "FrameTrellis 1.6.0",
     "name_en": "FrameTrellis 1.6.0",
