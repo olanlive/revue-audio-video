@@ -7,6 +7,9 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-07 | BananaV 0.4.0 | open-source, montage, multiplateforme | https://bananav-editor.github.io/ | https://olanlive.github.io/revue-audio-video/#2026-12-07-bananav-0-4-0 |
+| 2026-12-07 | OpenFilm 0.5.3 | open-source, ia, montage | https://openfilm.dev | https://olanlive.github.io/revue-audio-video/#2026-12-07-openfilm-0-5-3 |
+| 2026-12-07 | PySceneDetect 0.7.4 | open-source, montage, cli, ffmpeg | https://www.scenedetect.com/ | https://olanlive.github.io/revue-audio-video/#2026-12-07-pyscenedetect-0-7-4 |
 | 2026-12-05 | OBS Studio 33.1 bêta 1 | open-source, captation, streaming, beta | https://obsproject.com/ | https://olanlive.github.io/revue-audio-video/#2026-12-05-obs-studio-33-1-beta-1 |
 | 2026-12-05 | Kdenlive — campagne « Direct the future » 2027 | open-source, montage, mlt | https://kdenlive.org/fund/ | https://olanlive.github.io/revue-audio-video/#2026-12-05-kdenlive-campagne-direct-the-future-2027 |
 | 2026-12-05 | PitchNet 1.0.2 | open-source, ia, audio, plugin-audio | https://github.com/SessionLoops/PitchNet | https://olanlive.github.io/revue-audio-video/#2026-12-05-pitchnet-1-0-2 |

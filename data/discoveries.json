@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-07",
+    "name": "BananaV 0.4.0",
+    "name_en": "BananaV 0.4.0",
+    "summary": "Monteur vidéo libre (GPL-3.0) écrit en Rust pour Windows et Linux : timeline par pistes, hôtes OpenFX et VST 3. La 0.4.0 ajoute 267 effets calculés sur GPU (147 effets, 38 générateurs, 82 transitions), une ligne de commande et un serveur MCP pour agents IA.",
+    "summary_en": "Free (GPL-3.0) video editor written in Rust for Windows and Linux: track-based timeline, OpenFX and VST 3 hosts. Version 0.4.0 adds 267 GPU-drawn effects (147 effects, 38 generators, 82 transitions), a command line and an MCP server for AI agents.",
+    "url": "https://bananav-editor.github.io/",
+    "tags": [
+      "open-source",
+      "montage",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Recherche GitHub — acasoq-web/BananaV (release v0.4.0)",
+      "label_en": "GitHub search — acasoq-web/BananaV (v0.4.0 release)",
+      "url": "https://github.com/acasoq-web/BananaV/releases/tag/v0.4.0"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "OpenFilm 0.5.3",
+    "name_en": "OpenFilm 0.5.3",
+    "summary": "Agent vidéo IA open source (MIT) : il transforme un agent de code en agent vidéo qui monte un film sous vos yeux, que vous retouchez ensuite à la main. La 0.5.3 gère plusieurs timelines par projet (16:9 et 9:16, teaser, premier montage) et les keyframes de volume.",
+    "summary_en": "Open-source (MIT) AI video agent: it turns any coding agent into a video agent that edits a film while you watch, then lets you change it by hand. Version 0.5.3 adds several timelines per project (16:9 and 9:16, teaser, rough cut) and volume keyframes.",
+    "url": "https://openfilm.dev",
+    "tags": [
+      "open-source",
+      "ia",
+      "montage"
+    ],
+    "source": {
+      "label": "Recherche GitHub — openfilm/openfilm (release v0.5.3)",
+      "label_en": "GitHub search — openfilm/openfilm (v0.5.3 release)",
+      "url": "https://github.com/openfilm/openfilm/releases/tag/v0.5.3"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "PySceneDetect 0.7.4",
+    "name_en": "PySceneDetect 0.7.4",
+    "summary": "Le détecteur de plans (déjà vu en 0.7.3 le 9 nov) ajoute « save-chapters », qui exporte les scènes en chapitres FFmetadata à injecter avec ffmpeg sans réencodage, et « --stdin » pour analyser une vidéo reçue par un pipe.",
+    "summary_en": "The scene-cut detector (seen at 0.7.3 on Nov 9) adds save-chapters, which exports scenes as FFmetadata chapters you can mux in with ffmpeg without re-encoding, and --stdin to analyze video piped in.",
+    "url": "https://www.scenedetect.com/",
+    "tags": [
+      "open-source",
+      "montage",
+      "cli",
+      "ffmpeg"
+    ],
+    "source": {
+      "label": "Release GitHub — Breakthrough/PySceneDetect v0.7.4",
+      "label_en": "GitHub release — Breakthrough/PySceneDetect v0.7.4",
+      "url": "https://github.com/Breakthrough/PySceneDetect/releases/tag/v0.7.4"
+    }
+  },
+  {
     "date": "2026-12-05",
     "name": "OBS Studio 33.1 bêta 1",
     "name_en": "OBS Studio 33.1 beta 1",

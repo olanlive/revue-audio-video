@@ -5,8 +5,39 @@
     <link>https://olanlive.github.io/revue-audio-video/</link>
     <description>Veille logiciels, solutions et add-ons audio &amp; vidéo — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BananaV 0.4.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-07-bananav-0-4-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-07-bananav-0-4-0</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Monteur vidéo libre (GPL-3.0) écrit en Rust pour Windows et Linux : timeline par pistes, hôtes OpenFX et VST 3. La 0.4.0 ajoute 267 effets calculés sur GPU (147 effets, 38 générateurs, 82 transitions), une ligne de commande et un serveur MCP pour agents IA.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>OpenFilm 0.5.3</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-07-openfilm-0-5-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-07-openfilm-0-5-3</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Agent vidéo IA open source (MIT) : il transforme un agent de code en agent vidéo qui monte un film sous vos yeux, que vous retouchez ensuite à la main. La 0.5.3 gère plusieurs timelines par projet (16:9 et 9:16, teaser, premier montage) et les keyframes de volume.</description>
+      <category>open-source</category>
+      <category>ia</category>
+      <category>montage</category>
+    </item>
+    <item>
+      <title>PySceneDetect 0.7.4</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-07-pyscenedetect-0-7-4</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-07-pyscenedetect-0-7-4</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Le détecteur de plans (déjà vu en 0.7.3 le 9 nov) ajoute « save-chapters », qui exporte les scènes en chapitres FFmetadata à injecter avec ffmpeg sans réencodage, et « --stdin » pour analyser une vidéo reçue par un pipe.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>cli</category>
+      <category>ffmpeg</category>
+    </item>
     <item>
       <title>OBS Studio 33.1 bêta 1</title>
       <link>https://olanlive.github.io/revue-audio-video/#2026-12-05-obs-studio-33-1-beta-1</link>
@@ -1057,43 +1088,6 @@
       <category>open-source</category>
       <category>audio</category>
       <category>daw</category>
-    </item>
-    <item>
-      <title>SQ8L 1.0.0 bêta 3 (portage 64 bits)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-20-sq8l-1-0-0-beta-3-portage-64-bits</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-20-sq8l-1-0-0-beta-3-portage-64-bits</guid>
-      <pubDate>Tue, 20 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Portage 64 bits du SQ8L, émulation gratuite du synthé Ensoniq SQ-80 restée bloquée en 32 bits Windows : son identique à l’échantillon près, anciens projets et banques compatibles, en VST2/VST3/AU/CLAP et LV2 sous Linux. Code du portage sous MIT, encore en bêta.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-      <category>beta</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>LosslessCut 3.70.1</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-20-losslesscut-3-70-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-20-losslesscut-3-70-1</guid>
-      <pubDate>Tue, 20 Oct 2026 09:00:00 +0200</pubDate>
-      <description>L’outil libre (GPL-2.0) pour couper et remuxer vidéo et audio sans réencodage passe en 3.70 (19 oct) : FFmpeg 8.1 embarqué (corrige une CVE), éditeur de métadonnées très enrichi, coupes plus justes en MKV/WebM et thème clair/sombre. Sous Windows, prendre la 3.70.1.</description>
-      <category>open-source</category>
-      <category>montage</category>
-      <category>ffmpeg</category>
-      <category>securite</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>Concat 0.2.7 (bêta)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-19-concat-0-2-7-beta</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-19-concat-0-2-7-beta</guid>
-      <pubDate>Mon, 19 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Alternative libre à CapCut (AGPL-3.0) en Rust avec compositeur GPU : sous-titres auto via Whisper, synthèse et clonage de voix, détourage, keyframes et export jusqu’en 4K60 10 bits, le tout en local, sans filigrane ni compte. Pilotable par API JSON-RPC et serveur MCP.</description>
-      <category>open-source</category>
-      <category>montage</category>
-      <category>sous-titres</category>
-      <category>ia</category>
-      <category>beta</category>
-      <category>multiplateforme</category>
     </item>
   </channel>
 </rss>
