@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-11",
+    "name": "Kdenlive 26.12.0",
+    "name_en": "Kdenlive 26.12.0",
+    "summary": "Le monteur libre de KDE (sur MLT) sort sa 26.12 (10 déc.) : verrouillage d’un projet déjà ouvert sur une autre machine, titreur retravaillé (annuler/rétablir, copier-coller, plusieurs styles par bloc) et chemins relatifs pour déplacer un projet avec ses médias.",
+    "summary_en": "KDE’s free video editor (built on MLT) ships 26.12 (Dec 10): projects lock when opened on another machine, a reworked Titler (undo/redo, copy/paste, multiple styles per text block) and relative paths so a project moves along with its media.",
+    "url": "https://kdenlive.org/",
+    "tags": [
+      "open-source",
+      "montage",
+      "mlt",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Mastodon — @Patchbot_de",
+      "label_en": "Mastodon — @Patchbot_de",
+      "url": "https://mastodon.social/@Patchbot_de/117761806823199973"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "name": "qpwgraph 1.1.0",
+    "name_en": "qpwgraph 1.1.0",
+    "summary": "Gestionnaire graphique des connexions audio/MIDI/vidéo de PipeWire (Qt, GPL-2.0+), dans l’esprit de QjackCtl. La 1.1.0 (10 déc.) ajoute une disposition en couches (Sugiyama), un rangement des nœuds moins encombré et une recherche colorée selon les résultats.",
+    "summary_en": "A graphical patchbay for PipeWire audio/MIDI/video connections (Qt, GPL-2.0+), in the spirit of QjackCtl. 1.1.0 (Dec 10) adds a layered (Sugiyama) layout, less cluttered node arrangement and a search field color-coded by matches.",
+    "url": "https://gitlab.freedesktop.org/rncbc/qpwgraph",
+    "tags": [
+      "open-source",
+      "audio",
+      "gui"
+    ],
+    "source": {
+      "label": "LinuxMusicians — [ANN] qpwgraph v1.1.0",
+      "label_en": "LinuxMusicians — [ANN] qpwgraph v1.1.0",
+      "url": "https://linuxmusicians.com/viewtopic.php?p=190052#p190052"
+    }
+  },
+  {
     "date": "2026-12-09",
     "name": "OpenShot 4.3.0",
     "name_en": "OpenShot 4.3.0",

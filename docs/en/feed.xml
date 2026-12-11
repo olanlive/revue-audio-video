@@ -5,8 +5,29 @@
     <link>https://olanlive.github.io/revue-audio-video/en/</link>
     <description>Software, solutions and add-ons for audio &amp; video — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kdenlive 26.12.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-11-kdenlive-26-12-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-11-kdenlive-26-12-0</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
+      <description>KDE’s free video editor (built on MLT) ships 26.12 (Dec 10): projects lock when opened on another machine, a reworked Titler (undo/redo, copy/paste, multiple styles per text block) and relative paths so a project moves along with its media.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>mlt</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>qpwgraph 1.1.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-11-qpwgraph-1-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-11-qpwgraph-1-1-0</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A graphical patchbay for PipeWire audio/MIDI/video connections (Qt, GPL-2.0+), in the spirit of QjackCtl. 1.1.0 (Dec 10) adds a layered (Sugiyama) layout, less cluttered node arrangement and a search field color-coded by matches.</description>
+      <category>open-source</category>
+      <category>audio</category>
+      <category>gui</category>
+    </item>
     <item>
       <title>OpenShot 4.3.0</title>
       <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-09-openshot-4-3-0</link>
@@ -1071,27 +1092,6 @@
       <category>montage</category>
       <category>ia</category>
       <category>audio</category>
-    </item>
-    <item>
-      <title>melcom's FFmpeg Audio Normalizer 4.1.2</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-22-melcom-s-ffmpeg-audio-normalizer-4-1-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-22-melcom-s-ffmpeg-audio-normalizer-4-1-2</guid>
-      <pubDate>Thu, 22 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Open-source (MIT) GUI to loudness-normalize batches of audio files with FFmpeg. 4.1.2 (Oct 22) adds analysis reports (loudness, True Peak, dynamics), CSV export, optional output verification and fixes two-pass processing. Windows.</description>
-      <category>open-source</category>
-      <category>audio</category>
-      <category>ffmpeg</category>
-      <category>gui</category>
-    </item>
-    <item>
-      <title>Grain Freezer 1.0.0 (Amazing Noises)</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-22-grain-freezer-1-0-0-amazing-noises</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-22-grain-freezer-1-0-0-amazing-noises</guid>
-      <pubDate>Thu, 22 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Free plugin that freezes 150 ms of any sound into a granular cloud (up to 64 grains), manually or automatically in sync with tempo, blendable with the live input. No account or email; AU and VST3, macOS only.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
     </item>
   </channel>
 </rss>

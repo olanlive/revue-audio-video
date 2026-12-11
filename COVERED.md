@@ -7,6 +7,8 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-11 | Kdenlive 26.12.0 | open-source, montage, mlt, multiplateforme | https://kdenlive.org/ | https://olanlive.github.io/revue-audio-video/#2026-12-11-kdenlive-26-12-0 |
+| 2026-12-11 | qpwgraph 1.1.0 | open-source, audio, gui | https://gitlab.freedesktop.org/rncbc/qpwgraph | https://olanlive.github.io/revue-audio-video/#2026-12-11-qpwgraph-1-1-0 |
 | 2026-12-09 | OpenShot 4.3.0 | open-source, montage, encodage, multiplateforme | https://www.openshot.org/ | https://olanlive.github.io/revue-audio-video/#2026-12-09-openshot-4-3-0 |
 | 2026-12-09 | MPC-HC Video Editor 5.9.0 | open-source, montage, ffmpeg, gui | https://github.com/gouryellas/MPC-HC-Video-Editor | https://olanlive.github.io/revue-audio-video/#2026-12-09-mpc-hc-video-editor-5-9-0 |
 | 2026-12-09 | auto-editor 31.12.0 | open-source, montage, cli, sous-titres | https://auto-editor.com/ | https://olanlive.github.io/revue-audio-video/#2026-12-09-auto-editor-31-12-0 |
