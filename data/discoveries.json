@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-13",
+    "name": "Catavan 0.4.0",
+    "name_en": "Catavan 0.4.0",
+    "summary": "Le fork Kdenlive façon VEGAS (vu en 0.3.0 le 29 nov) passe au montage assisté par IA : transcription mot à mot en local (WhisperX ou whisper.cpp), pré-montage qui marque pauses, respirations et reprises, sous-titres qui suivent le montage. 0.4.0 (11 déc), Linux.",
+    "summary_en": "The VEGAS-style Kdenlive fork (seen as 0.3.0 on Nov 29) adds AI-assisted editing: local word-level transcription (WhisperX or whisper.cpp), a pre-edit that marks pauses, breaths and retakes, and subtitles that follow the edit. 0.4.0 (Dec 11), Linux.",
+    "url": "https://github.com/Matheus290/Catavan",
+    "tags": [
+      "open-source",
+      "montage",
+      "ia",
+      "sous-titres",
+      "beta"
+    ],
+    "source": {
+      "label": "Release GitHub — Matheus290/Catavan v0.4.0",
+      "label_en": "GitHub release — Matheus290/Catavan v0.4.0",
+      "url": "https://github.com/Matheus290/Catavan/releases/tag/v0.4.0"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "name": "Recordly 2.0",
+    "name_en": "Recordly 2.0",
+    "summary": "L’enregistreur d’écran libre (AGPL-3.0) avec zooms auto, effets de curseur et montage sur timeline sort en version finale (bêta vue le 25 nov) : interface refaite, partage par lien avec commentaires au bon moment, exports MP4 fiabilisés. 12 déc, Mac/Windows/Linux.",
+    "summary_en": "The free (AGPL-3.0) screen recorder with auto zooms, cursor effects and timeline editing ships its final 2.0 (beta seen Nov 25): rebuilt interface, link sharing with time-stamped comments, more reliable MP4 exports. Dec 12, Mac/Windows/Linux.",
+    "url": "https://github.com/webadderallorg/Recordly",
+    "tags": [
+      "open-source",
+      "captation",
+      "montage",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Neowin — Recordly 2.0 Final",
+      "label_en": "Neowin — Recordly 2.0 Final",
+      "url": "https://www.neowin.net/software/recordly/"
+    }
+  },
+  {
     "date": "2026-12-11",
     "name": "Kdenlive 26.12.0",
     "name_en": "Kdenlive 26.12.0",

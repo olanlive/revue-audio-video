@@ -7,6 +7,8 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-13 | Catavan 0.4.0 | open-source, montage, ia, sous-titres, beta | https://github.com/Matheus290/Catavan | https://olanlive.github.io/revue-audio-video/#2026-12-13-catavan-0-4-0 |
+| 2026-12-13 | Recordly 2.0 | open-source, captation, montage, multiplateforme | https://github.com/webadderallorg/Recordly | https://olanlive.github.io/revue-audio-video/#2026-12-13-recordly-2-0 |
 | 2026-12-11 | Kdenlive 26.12.0 | open-source, montage, mlt, multiplateforme | https://kdenlive.org/ | https://olanlive.github.io/revue-audio-video/#2026-12-11-kdenlive-26-12-0 |
 | 2026-12-11 | qpwgraph 1.1.0 | open-source, audio, gui | https://gitlab.freedesktop.org/rncbc/qpwgraph | https://olanlive.github.io/revue-audio-video/#2026-12-11-qpwgraph-1-1-0 |
 | 2026-12-09 | OpenShot 4.3.0 | open-source, montage, encodage, multiplateforme | https://www.openshot.org/ | https://olanlive.github.io/revue-audio-video/#2026-12-09-openshot-4-3-0 |

@@ -5,8 +5,31 @@
     <link>https://olanlive.github.io/revue-audio-video/en/</link>
     <description>Software, solutions and add-ons for audio &amp; video — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Catavan 0.4.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-13-catavan-0-4-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-13-catavan-0-4-0</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The VEGAS-style Kdenlive fork (seen as 0.3.0 on Nov 29) adds AI-assisted editing: local word-level transcription (WhisperX or whisper.cpp), a pre-edit that marks pauses, breaths and retakes, and subtitles that follow the edit. 0.4.0 (Dec 11), Linux.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>ia</category>
+      <category>sous-titres</category>
+      <category>beta</category>
+    </item>
+    <item>
+      <title>Recordly 2.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-13-recordly-2-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-13-recordly-2-0</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The free (AGPL-3.0) screen recorder with auto zooms, cursor effects and timeline editing ships its final 2.0 (beta seen Nov 25): rebuilt interface, link sharing with time-stamped comments, more reliable MP4 exports. Dec 12, Mac/Windows/Linux.</description>
+      <category>open-source</category>
+      <category>captation</category>
+      <category>montage</category>
+      <category>multiplateforme</category>
+    </item>
     <item>
       <title>Kdenlive 26.12.0</title>
       <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-11-kdenlive-26-12-0</link>
@@ -1071,27 +1094,6 @@
       <category>ia</category>
       <category>sous-titres</category>
       <category>restauration</category>
-    </item>
-    <item>
-      <title>Casetera</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-23-casetera</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-23-casetera</guid>
-      <pubDate>Fri, 23 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Free cassette and studio tape emulation with no DRM or online activation: four tape characters, from warm 80s mixtape to dictaphone-style lo-fi degradation, with wow and hiss. VST3, AU, CLAP.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-    </item>
-    <item>
-      <title>Ultra Video Editor 1.4.6</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-22-ultra-video-editor-1-4-6</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-22-ultra-video-editor-1-4-6</guid>
-      <pubDate>Thu, 22 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Open-source (GPL-3.0) video editor built by a blind developer, fully keyboard-driven with JAWS and NVDA. 1.4.6 (Oct 21) generates audio description: Gemini watches the video, writes an editable script fitted to the pauses, and a voice mixes it in. Windows.</description>
-      <category>open-source</category>
-      <category>montage</category>
-      <category>ia</category>
-      <category>audio</category>
     </item>
   </channel>
 </rss>
