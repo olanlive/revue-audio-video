@@ -5,8 +5,40 @@
     <link>https://olanlive.github.io/revue-audio-video/en/</link>
     <description>Software, solutions and add-ons for audio &amp; video — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amber 1.8.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-15-amber-1-8-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-15-amber-1-8-0</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) video editor picking up Olive 0.1 where it stopped in 2019: under-5 MB binary, GPU rendering (Vulkan/Metal/D3D), hardware decoding. Version 1.8 adds a .cube LUT effect and a privacy blur mask, and fixes interlaced video. AI-maintained code.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>Shutter Encoder 20.6</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-15-shutter-encoder-20-6</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-15-shutter-encoder-20-6</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The free (GPL-3.0) FFmpeg-based converter designed by video editors ships 20.6: rebuilt Video inserts, in/out points set through FFmpeg commands, AV1 constant quality fixed on Linux and with hardware acceleration. Intel Macs dropped.</description>
+      <category>open-source</category>
+      <category>encodage</category>
+      <category>ffmpeg</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>Editroom 1.3.7</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-15-editroom-1-3-7</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-15-editroom-1-3-7</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (MIT) 7.5 MB video editor for Mac, launched mid-November: realtime 4K without proxies, LUT color grading, speed ramps, voice isolation, loudness targets and AI-agent control. Version 1.3.7 (Dec 13) adds film grain and blend modes.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>etalonnage</category>
+    </item>
     <item>
       <title>Catavan 0.4.0</title>
       <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-13-catavan-0-4-0</link>
@@ -1062,38 +1094,6 @@
       <category>audio</category>
       <category>plugin-audio</category>
       <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>Noteahead 10.0.0</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-23-noteahead-10-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-23-noteahead-10-0-0</guid>
-      <pubDate>Fri, 23 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Open-source (GPL-3.0) MIDI tracker and sequencer built for Linux, with built-in synths and effects. 10.0.0 (Oct 17) adds a Juno-60-style polysynth, an FM drum machine, a four-LFO device, automation of any parameter and a dynamic EQ.</description>
-      <category>open-source</category>
-      <category>audio</category>
-      <category>daw</category>
-    </item>
-    <item>
-      <title>RTMP Server Source 0.1.0 (plugin OBS)</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-23-rtmp-server-source-0-1-0-plugin-obs</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-23-rtmp-server-source-0-1-0-plugin-obs</guid>
-      <pubDate>Fri, 23 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Open-source (GPL-2.0) plugin that puts an RTMP server inside OBS: cameras, phones or other PCs stream to it and show up as a normal source, no nginx. Several keys on one port, auto-reconnect, H.264/HEVC/AV1. AI-written; 0.1.0 (Oct 22), macOS only.</description>
-      <category>open-source</category>
-      <category>captation</category>
-      <category>streaming</category>
-      <category>beta</category>
-    </item>
-    <item>
-      <title>pyVideoTrans 4.17</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-23-pyvideotrans-4-17</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-23-pyvideotrans-4-17</guid>
-      <pubDate>Fri, 23 Oct 2026 09:00:00 +0200</pubDate>
-      <description>The open-source AI video translation and dubbing tool adds in 4.17 (Oct 23) two denoising and voice separation models based on audio.cpp (zipenhancer, mel_band_roformer), plus an option that shortens translated subtitles so dubbing fits.</description>
-      <category>open-source</category>
-      <category>ia</category>
-      <category>sous-titres</category>
-      <category>restauration</category>
     </item>
   </channel>
 </rss>

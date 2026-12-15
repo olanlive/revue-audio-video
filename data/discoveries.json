@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-15",
+    "name": "Amber 1.8.0",
+    "name_en": "Amber 1.8.0",
+    "summary": "Monteur vidéo libre (GPL-3.0) qui reprend Olive 0.1 là où il s’était arrêté en 2019 : binaire de moins de 5 Mo, rendu GPU (Vulkan/Metal/D3D), décodage matériel. La 1.8 ajoute un effet LUT .cube et un floutage de zone, et répare la vidéo entrelacée. Code maintenu avec l’IA.",
+    "summary_en": "Free (GPL-3.0) video editor picking up Olive 0.1 where it stopped in 2019: under-5 MB binary, GPU rendering (Vulkan/Metal/D3D), hardware decoding. Version 1.8 adds a .cube LUT effect and a privacy blur mask, and fixes interlaced video. AI-maintained code.",
+    "url": "https://github.com/baptisterajaut/amber",
+    "tags": [
+      "open-source",
+      "montage",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Mastodon — @WebAppsMagazine@mastodon.uno",
+      "label_en": "Mastodon — @WebAppsMagazine@mastodon.uno",
+      "url": "https://mastodon.uno/@WebAppsMagazine/117789033961743668"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "Shutter Encoder 20.6",
+    "name_en": "Shutter Encoder 20.6",
+    "summary": "Le convertisseur libre (GPL-3.0) basé sur FFmpeg, pensé par des monteurs, sort sa 20.6 : incrustations vidéo refaites, points d’entrée/sortie via commandes FFmpeg, AV1 à qualité constante corrigé sous Linux et en accélération matérielle. Fin des Mac Intel.",
+    "summary_en": "The free (GPL-3.0) FFmpeg-based converter designed by video editors ships 20.6: rebuilt Video inserts, in/out points set through FFmpeg commands, AV1 constant quality fixed on Linux and with hardware acceleration. Intel Macs dropped.",
+    "url": "https://www.shutterencoder.com/",
+    "tags": [
+      "open-source",
+      "encodage",
+      "ffmpeg",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Neowin — Shutter Encoder 20.6",
+      "label_en": "Neowin — Shutter Encoder 20.6",
+      "url": "https://www.neowin.net/software/shutter-encoder/"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "Editroom 1.3.7",
+    "name_en": "Editroom 1.3.7",
+    "summary": "Monteur vidéo libre (MIT) pour Mac de 7,5 Mo, lancé mi-novembre : 4K en temps réel sans proxys, étalonnage avec LUT, rampes de vitesse, isolation de la voix, cibles de loudness et pilotage par agents IA. La 1.3.7 (13 déc.) ajoute grain film et modes de fusion.",
+    "summary_en": "Free (MIT) 7.5 MB video editor for Mac, launched mid-November: realtime 4K without proxies, LUT color grading, speed ramps, voice isolation, loudness targets and AI-agent control. Version 1.3.7 (Dec 13) adds film grain and blend modes.",
+    "url": "https://github.com/robbietilton/Editroom",
+    "tags": [
+      "open-source",
+      "montage",
+      "etalonnage"
+    ],
+    "source": {
+      "label": "Recherche GitHub — robbietilton/Editroom (release v1.3.7)",
+      "label_en": "GitHub search — robbietilton/Editroom (v1.3.7 release)",
+      "url": "https://github.com/robbietilton/Editroom/releases/tag/v1.3.7"
+    }
+  },
+  {
     "date": "2026-12-13",
     "name": "Catavan 0.4.0",
     "name_en": "Catavan 0.4.0",

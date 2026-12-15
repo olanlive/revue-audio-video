@@ -7,6 +7,9 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-15 | Amber 1.8.0 | open-source, montage, multiplateforme | https://github.com/baptisterajaut/amber | https://olanlive.github.io/revue-audio-video/#2026-12-15-amber-1-8-0 |
+| 2026-12-15 | Shutter Encoder 20.6 | open-source, encodage, ffmpeg, gui, multiplateforme | https://www.shutterencoder.com/ | https://olanlive.github.io/revue-audio-video/#2026-12-15-shutter-encoder-20-6 |
+| 2026-12-15 | Editroom 1.3.7 | open-source, montage, etalonnage | https://github.com/robbietilton/Editroom | https://olanlive.github.io/revue-audio-video/#2026-12-15-editroom-1-3-7 |
 | 2026-12-13 | Catavan 0.4.0 | open-source, montage, ia, sous-titres, beta | https://github.com/Matheus290/Catavan | https://olanlive.github.io/revue-audio-video/#2026-12-13-catavan-0-4-0 |
 | 2026-12-13 | Recordly 2.0 | open-source, captation, montage, multiplateforme | https://github.com/webadderallorg/Recordly | https://olanlive.github.io/revue-audio-video/#2026-12-13-recordly-2-0 |
 | 2026-12-11 | Kdenlive 26.12.0 | open-source, montage, mlt, multiplateforme | https://kdenlive.org/ | https://olanlive.github.io/revue-audio-video/#2026-12-11-kdenlive-26-12-0 |
