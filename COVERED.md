@@ -7,6 +7,8 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-17 | WeftCut 0.9.2 | open-source, montage, ia, beta, multiplateforme | https://github.com/WeftCut/WeftCut | https://olanlive.github.io/revue-audio-video/#2026-12-17-weftcut-0-9-2 |
+| 2026-12-17 | MPC-HC Video Editor 6.0.0 | open-source, montage, ffmpeg, gui | https://github.com/gouryellas/MPC-HC-Video-Editor | https://olanlive.github.io/revue-audio-video/#2026-12-17-mpc-hc-video-editor-6-0-0 |
 | 2026-12-15 | Amber 1.8.0 | open-source, montage, multiplateforme | https://github.com/baptisterajaut/amber | https://olanlive.github.io/revue-audio-video/#2026-12-15-amber-1-8-0 |
 | 2026-12-15 | Shutter Encoder 20.6 | open-source, encodage, ffmpeg, gui, multiplateforme | https://www.shutterencoder.com/ | https://olanlive.github.io/revue-audio-video/#2026-12-15-shutter-encoder-20-6 |
 | 2026-12-15 | Editroom 1.3.7 | open-source, montage, etalonnage | https://github.com/robbietilton/Editroom | https://olanlive.github.io/revue-audio-video/#2026-12-15-editroom-1-3-7 |

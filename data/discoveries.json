@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-17",
+    "name": "WeftCut 0.9.2",
+    "name_en": "WeftCut 0.9.2",
+    "summary": "Monteur vidéo libre (MIT) que votre agent IA pilote via MCP : chaque modification arrive sur la timeline pendant la lecture, et reste éditable à la main. La 0.9.2 (15 déc.) ajoute la revue des changements par lecture et l’enregistrement d’écran. Windows, Mac, Linux.",
+    "summary_en": "Free (MIT) video editor your AI agent drives over MCP: every edit lands on the timeline during playback and stays editable by hand. Version 0.9.2 (Dec 15) adds playback-based review of changes and screen recording. Windows, Mac, Linux.",
+    "url": "https://github.com/WeftCut/WeftCut",
+    "tags": [
+      "open-source",
+      "montage",
+      "ia",
+      "beta",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Recherche GitHub — WeftCut/WeftCut (release v0.9.2)",
+      "label_en": "GitHub search — WeftCut/WeftCut (v0.9.2 release)",
+      "url": "https://github.com/WeftCut/WeftCut/releases/tag/v0.9.2"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "MPC-HC Video Editor 6.0.0",
+    "name_en": "MPC-HC Video Editor 6.0.0",
+    "summary": "L’outil libre (GPL-3.0) pour couper et fusionner des clips depuis le lecteur MPC-HC (vu en 5.9.0 le 9 déc.) passe en 6.0 : fusion dans l’ordre de sélection de l’Explorateur avec aperçu en direct, glisser-déposer de plusieurs vidéos, boutons annuler/restaurer dans l’overlay.",
+    "summary_en": "The free (GPL-3.0) tool for cutting and merging clips from the MPC-HC player (seen as 5.9.0 on Dec 9) reaches 6.0: merges follow your Explorer selection order with a live preview, multiple videos can be dropped in, and the overlay gets undo/restore buttons.",
+    "url": "https://github.com/gouryellas/MPC-HC-Video-Editor",
+    "tags": [
+      "open-source",
+      "montage",
+      "ffmpeg",
+      "gui"
+    ],
+    "source": {
+      "label": "Neowin — MPC-HC Video Editor 6.0.0",
+      "label_en": "Neowin — MPC-HC Video Editor 6.0.0",
+      "url": "https://www.neowin.net/software/mpc-hc-video-editor/"
+    }
+  },
+  {
     "date": "2026-12-15",
     "name": "Amber 1.8.0",
     "name_en": "Amber 1.8.0",

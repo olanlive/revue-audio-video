@@ -5,8 +5,31 @@
     <link>https://olanlive.github.io/revue-audio-video/en/</link>
     <description>Software, solutions and add-ons for audio &amp; video — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>WeftCut 0.9.2</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-17-weftcut-0-9-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-17-weftcut-0-9-2</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (MIT) video editor your AI agent drives over MCP: every edit lands on the timeline during playback and stays editable by hand. Version 0.9.2 (Dec 15) adds playback-based review of changes and screen recording. Windows, Mac, Linux.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>ia</category>
+      <category>beta</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>MPC-HC Video Editor 6.0.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-17-mpc-hc-video-editor-6-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-12-17-mpc-hc-video-editor-6-0-0</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The free (GPL-3.0) tool for cutting and merging clips from the MPC-HC player (seen as 5.9.0 on Dec 9) reaches 6.0: merges follow your Explorer selection order with a live preview, multiple videos can be dropped in, and the overlay gets undo/restore buttons.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>ffmpeg</category>
+      <category>gui</category>
+    </item>
     <item>
       <title>Amber 1.8.0</title>
       <link>https://olanlive.github.io/revue-audio-video/en/#2026-12-15-amber-1-8-0</link>
@@ -1073,27 +1096,6 @@
       <category>gratuit</category>
       <category>audio</category>
       <category>plugin-audio</category>
-    </item>
-    <item>
-      <title>Mewlure (Cat Psychedelia)</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-24-mewlure-cat-psychedelia</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-24-mewlure-cat-psychedelia</guid>
-      <pubDate>Sat, 24 Oct 2026 09:00:00 +0200</pubDate>
-      <description>A one-knob ambient reverb: DIVE makes the tail longer, wider, darker and wobblier at once, with automatic level matching and 36 presets. Pay what you want from $0, VST3/AU for macOS and Windows, no account or activation.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-    </item>
-    <item>
-      <title>FSVR 0.8.3</title>
-      <link>https://olanlive.github.io/revue-audio-video/en/#2026-10-23-fsvr-0-8-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/en/#2026-10-23-fsvr-0-8-3</guid>
-      <pubDate>Fri, 23 Oct 2026 09:00:00 +0200</pubDate>
-      <description>The 1998 Yamaha FS1R rebuilt as open source (GPL-3.0) from its firmware: 88 FM algorithms, the original effects emulated, 1408 factory voices and formant Fseq playback. VST3, CLAP, VST2, AU or standalone on Linux, Windows and macOS; 0.8.3 is out (Oct 23).</description>
-      <category>open-source</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-      <category>multiplateforme</category>
     </item>
   </channel>
 </rss>
