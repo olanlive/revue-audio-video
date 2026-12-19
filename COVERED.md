@@ -7,6 +7,11 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-19 | ffmpegnodes 0.15.0 | open-source, encodage, ffmpeg, gui, multiplateforme | https://github.com/ChrisPZone/ffmpegnodes | https://olanlive.github.io/revue-audio-video/#2026-12-19-ffmpegnodes-0-15-0 |
+| 2026-12-19 | MediaInfo 26.12 | open-source, encodage, gui, cli, multiplateforme | https://mediaarea.net/MediaInfo | https://olanlive.github.io/revue-audio-video/#2026-12-19-mediainfo-26-12 |
+| 2026-12-19 | Whisper Transcriber Suite 2.6.0 | open-source, sous-titres, ia, gui, multiplateforme | https://whisper-transcriber-suite.com | https://olanlive.github.io/revue-audio-video/#2026-12-19-whisper-transcriber-suite-2-6-0 |
+| 2026-12-19 | Transmute 2.5.0 | open-source, encodage, gui, multiplateforme | https://transmute.sh | https://olanlive.github.io/revue-audio-video/#2026-12-19-transmute-2-5-0 |
+| 2026-12-19 | Audacity 4.1.0 bêta 1 | open-source, audio, edition-audio, beta, multiplateforme | https://www.audacityteam.org/ | https://olanlive.github.io/revue-audio-video/#2026-12-19-audacity-4-1-0-beta-1 |
 | 2026-12-17 | WeftCut 0.9.2 | open-source, montage, ia, beta, multiplateforme | https://github.com/WeftCut/WeftCut | https://olanlive.github.io/revue-audio-video/#2026-12-17-weftcut-0-9-2 |
 | 2026-12-17 | MPC-HC Video Editor 6.0.0 | open-source, montage, ffmpeg, gui | https://github.com/gouryellas/MPC-HC-Video-Editor | https://olanlive.github.io/revue-audio-video/#2026-12-17-mpc-hc-video-editor-6-0-0 |
 | 2026-12-15 | Amber 1.8.0 | open-source, montage, multiplateforme | https://github.com/baptisterajaut/amber | https://olanlive.github.io/revue-audio-video/#2026-12-15-amber-1-8-0 |

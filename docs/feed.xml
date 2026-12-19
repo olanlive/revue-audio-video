@@ -5,8 +5,67 @@
     <link>https://olanlive.github.io/revue-audio-video/</link>
     <description>Veille logiciels, solutions et add-ons audio &amp; vidéo — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ffmpegnodes 0.15.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-19-ffmpegnodes-0-15-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-19-ffmpegnodes-0-15-0</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Éditeur nodal libre (MIT) pour FFmpeg : relie entrées, filtres et encodeurs en une commande. La 0.15 (18 déc.) ajoute le pipeline GPU Vulkan (décodage, interpolation fruc_vulkan, débruitage nlmeans_vulkan, encodage H.264/HEVC/AV1) et tous les filtres CUDA.</description>
+      <category>open-source</category>
+      <category>encodage</category>
+      <category>ffmpeg</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>MediaInfo 26.12</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-19-mediainfo-26-12</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-19-mediainfo-26-12</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>L’inspecteur libre (BSD-2-Clause) de métadonnées audio/vidéo passe en 26.12 (17 déc.) : analyse des flux VVC et JPEG XL, contrôle de conformité MXF, IMF, Dolby Vision et EBU QC, démarrage Windows accéléré, icônes lisibles en mode sombre et intégration bureau Linux.</description>
+      <category>open-source</category>
+      <category>encodage</category>
+      <category>gui</category>
+      <category>cli</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>Whisper Transcriber Suite 2.6.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-19-whisper-transcriber-suite-2-6-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-19-whisper-transcriber-suite-2-6-0</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Application libre (BSD-3-Clause) de transcription et sous-titrage hors ligne (SRT, VTT) via faster-whisper, whisper.cpp ou NVIDIA Parakeet, avec API locale et MCP. La 2.6.0 (16 déc.) empêche la mise en veille, récupère les captations interrompues et déporte les modèles.</description>
+      <category>open-source</category>
+      <category>sous-titres</category>
+      <category>ia</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>Transmute 2.5.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-19-transmute-2-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-19-transmute-2-5-0</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Convertisseur et compresseur auto-hébergé libre (MIT) pour vidéo, audio et images. La 2.5.0 (19 déc.) ajoute l’accélération matérielle Intel QSV/VA-API (après NVIDIA NVENC), préserve les pistes audio et sous-titres en compression vidéo et regroupe les lots.</description>
+      <category>open-source</category>
+      <category>encodage</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>Audacity 4.1.0 bêta 1</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-19-audacity-4-1-0-beta-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-19-audacity-4-1-0-beta-1</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Première bêta de la 4.1 (18 déc.) pour l’éditeur audio libre : retour des macros revues (recherche, glisser-déposer, traitement par lots), lecture à vitesse variable à hauteur conservée, Auto Duck, enregistrement programmé ou activé au son et poignées de fondu.</description>
+      <category>open-source</category>
+      <category>audio</category>
+      <category>edition-audio</category>
+      <category>beta</category>
+      <category>multiplateforme</category>
+    </item>
     <item>
       <title>WeftCut 0.9.2</title>
       <link>https://olanlive.github.io/revue-audio-video/#2026-12-17-weftcut-0-9-2</link>
@@ -1044,58 +1103,6 @@
       <category>audio</category>
       <category>daw</category>
       <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>ZANHYANG6 0.9.0 (Reverb Rack)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-25-zanhyang6-0-9-0-reverb-rack</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-25-zanhyang6-0-9-0-reverb-rack</guid>
-      <pubDate>Sun, 25 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Réverbe libre (GPL-3.0) pour Linux en CLAP/VST3, écrite en Rust : six moteurs (pièce, hall, plaque, ressort, numérique vintage, shimmer) avec visualiseurs en temps réel. La 0.9.0 la rend indépendante de la fréquence d’échantillonnage (44,1 à 192 kHz). À compiler soi-même.</description>
-      <category>open-source</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-    </item>
-    <item>
-      <title>Noah Voxstrip Magik (Velvet Audio)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-25-noah-voxstrip-magik-velvet-audio</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-25-noah-voxstrip-magik-velvet-audio</guid>
-      <pubDate>Sun, 25 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Tranche de console vocale gratuite en VST3 (Windows, macOS) : deux compresseurs FET et MOD chaînables, EQ, saturation à lampe, de-esser et un moteur de compression parallèle pour la densité. Compte gratuit requis.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
-    </item>
-    <item>
-      <title>OBS Studio 33.0</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-24-obs-studio-33-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-24-obs-studio-33-0</guid>
-      <pubDate>Sat, 24 Oct 2026 09:00:00 +0200</pubDate>
-      <description>La version finale d’OBS 33 est sortie dans la nuit du 23 au 24 oct : moteur de sources navigateur (CEF) mis à jour, chargement des plugins refondu, magnétisme des sources amélioré, NVENC sur Arm64 et derniers SDK NVIDIA Broadcast.</description>
-      <category>open-source</category>
-      <category>captation</category>
-      <category>streaming</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>Steam Audio Isolator 0.4.1</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-24-steam-audio-isolator-0-4-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-24-steam-audio-isolator-0-4-1</guid>
-      <pubDate>Sat, 24 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Outil Flatpak pour Linux qui relie via PipeWire le son des seuls jeux choisis à l’enregistrement ou au streaming Steam, sans le reste du son système. La 0.4 (24 oct) ajoute le routage multi-jeux et passe à PyQt6 ; code publié sans licence explicite.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>captation</category>
-      <category>streaming</category>
-    </item>
-    <item>
-      <title>Echolite (D16 Group)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-24-echolite-d16-group</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-24-echolite-d16-group</guid>
-      <pubDate>Sat, 24 Oct 2026 09:00:00 +0200</pubDate>
-      <description>Délai gratuit et sans chichis de D16 Group : pré-délai dédié, synchro au tempo du DAW, étalement stéréo et filtre multimode intégré, de l’ambiance discrète aux échos rythmiques. VST2/VST3/AAX sur Windows, AU sur macOS.</description>
-      <category>gratuit</category>
-      <category>audio</category>
-      <category>plugin-audio</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,104 @@
 [
   {
+    "date": "2026-12-19",
+    "name": "ffmpegnodes 0.15.0",
+    "name_en": "ffmpegnodes 0.15.0",
+    "summary": "Éditeur nodal libre (MIT) pour FFmpeg : relie entrées, filtres et encodeurs en une commande. La 0.15 (18 déc.) ajoute le pipeline GPU Vulkan (décodage, interpolation fruc_vulkan, débruitage nlmeans_vulkan, encodage H.264/HEVC/AV1) et tous les filtres CUDA.",
+    "summary_en": "Free (MIT) desktop node editor for FFmpeg: wire inputs, filters and encoders into one command. Version 0.15 (Dec 18) adds a full Vulkan GPU pipeline (decoding, fruc_vulkan interpolation, nlmeans_vulkan denoise, H.264/HEVC/AV1 presets) and all CUDA filters.",
+    "url": "https://github.com/ChrisPZone/ffmpegnodes",
+    "tags": [
+      "open-source",
+      "encodage",
+      "ffmpeg",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Release GitHub — ChrisPZone/ffmpegnodes v0.15.0",
+      "label_en": "GitHub release — ChrisPZone/ffmpegnodes v0.15.0",
+      "url": "https://github.com/ChrisPZone/ffmpegnodes/releases/tag/v0.15.0"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "MediaInfo 26.12",
+    "name_en": "MediaInfo 26.12",
+    "summary": "L’inspecteur libre (BSD-2-Clause) de métadonnées audio/vidéo passe en 26.12 (17 déc.) : analyse des flux VVC et JPEG XL, contrôle de conformité MXF, IMF, Dolby Vision et EBU QC, démarrage Windows accéléré, icônes lisibles en mode sombre et intégration bureau Linux.",
+    "summary_en": "The open-source (BSD-2-Clause) video/audio metadata inspector reaches 26.12 (Dec 17): VVC stream and JPEG XL parsing, MXF/IMF/Dolby Vision/EBU QC conformance checker, faster Windows startup, readable dark-mode icons and Linux Qt desktop integration.",
+    "url": "https://mediaarea.net/MediaInfo",
+    "tags": [
+      "open-source",
+      "encodage",
+      "gui",
+      "cli",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Neowin — MediaInfo 26.12",
+      "label_en": "Neowin — MediaInfo 26.12",
+      "url": "https://www.neowin.net/software/mediainfo/"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Whisper Transcriber Suite 2.6.0",
+    "name_en": "Whisper Transcriber Suite 2.6.0",
+    "summary": "Application libre (BSD-3-Clause) de transcription et sous-titrage hors ligne (SRT, VTT) via faster-whisper, whisper.cpp ou NVIDIA Parakeet, avec API locale et MCP. La 2.6.0 (16 déc.) empêche la mise en veille, récupère les captations interrompues et déporte les modèles.",
+    "summary_en": "Free (BSD-3-Clause) offline desktop app for audio/video transcription and batch subtitles (SRT, VTT) via faster-whisper, whisper.cpp or NVIDIA Parakeet, with local API and MCP. Version 2.6.0 (Dec 16) prevents sleep, recovers interrupted live recordings and relocates models.",
+    "url": "https://whisper-transcriber-suite.com",
+    "tags": [
+      "open-source",
+      "sous-titres",
+      "ia",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Release GitHub — Milomilo777/whisper-transcriber-suite v2.6.0",
+      "label_en": "GitHub release — Milomilo777/whisper-transcriber-suite v2.6.0",
+      "url": "https://github.com/Milomilo777/whisper-transcriber-suite/releases/tag/v2.6.0"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Transmute 2.5.0",
+    "name_en": "Transmute 2.5.0",
+    "summary": "Convertisseur et compresseur auto-hébergé libre (MIT) pour vidéo, audio et images. La 2.5.0 (19 déc.) ajoute l’accélération matérielle Intel QSV/VA-API (après NVIDIA NVENC), préserve les pistes audio et sous-titres en compression vidéo et regroupe les lots.",
+    "summary_en": "Open-source (MIT) self-hosted file converter and compressor for video, audio and images. Version 2.5.0 (Dec 19) adds Intel QSV/VA-API hardware acceleration (alongside NVIDIA NVENC), preserves audio and subtitle tracks during video compression and groups batch jobs.",
+    "url": "https://transmute.sh",
+    "tags": [
+      "open-source",
+      "encodage",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Mastodon — @Pikapods",
+      "label_en": "Mastodon — @Pikapods",
+      "url": "https://mastodon.social/@Pikapods/117811886242361586"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Audacity 4.1.0 bêta 1",
+    "name_en": "Audacity 4.1.0 Beta 1",
+    "summary": "Première bêta de la 4.1 (18 déc.) pour l’éditeur audio libre : retour des macros revues (recherche, glisser-déposer, traitement par lots), lecture à vitesse variable à hauteur conservée, Auto Duck, enregistrement programmé ou activé au son et poignées de fondu.",
+    "summary_en": "First 4.1 beta (Dec 18) for the open-source audio editor: redesigned macros (search, drag-to-reorder, batch), pitch-preserving Play-at-Speed, Auto Duck and classic effects, timed and sound-activated recording, plus clip-corner fade handles.",
+    "url": "https://www.audacityteam.org/",
+    "tags": [
+      "open-source",
+      "audio",
+      "edition-audio",
+      "beta",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "VideoHelp — Audacity",
+      "label_en": "VideoHelp — Audacity",
+      "url": "https://www.videohelp.com/software/Audacity"
+    }
+  },
+  {
     "date": "2026-12-17",
     "name": "WeftCut 0.9.2",
     "name_en": "WeftCut 0.9.2",
