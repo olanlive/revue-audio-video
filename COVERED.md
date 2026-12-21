@@ -7,6 +7,11 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-21 | HandBrake 1.12.0 | open-source, encodage, ffmpeg, gui, cli, multiplateforme | https://handbrake.fr/ | https://olanlive.github.io/revue-audio-video/#2026-12-21-handbrake-1-12-0 |
+| 2026-12-21 | Videomass 6.1.40 | open-source, encodage, ffmpeg, gui, multiplateforme | https://jeanslack.github.io/Videomass/ | https://olanlive.github.io/revue-audio-video/#2026-12-21-videomass-6-1-40 |
+| 2026-12-21 | Subtitle Edit 5.5.0 | open-source, sous-titres, gui, multiplateforme | https://github.com/SubtitleEdit/subtitleedit | https://olanlive.github.io/revue-audio-video/#2026-12-21-subtitle-edit-5-5-0 |
+| 2026-12-21 | auto-editor 31.13.0 | open-source, montage, cli, multiplateforme | https://auto-editor.com/ | https://olanlive.github.io/revue-audio-video/#2026-12-21-auto-editor-31-13-0 |
+| 2026-12-21 | Qtractor 1.7.1 | open-source, audio, daw, gui | https://qtractor.org/ | https://olanlive.github.io/revue-audio-video/#2026-12-21-qtractor-1-7-1 |
 | 2026-12-19 | ffmpegnodes 0.15.0 | open-source, encodage, ffmpeg, gui, multiplateforme | https://github.com/ChrisPZone/ffmpegnodes | https://olanlive.github.io/revue-audio-video/#2026-12-19-ffmpegnodes-0-15-0 |
 | 2026-12-19 | MediaInfo 26.12 | open-source, encodage, gui, cli, multiplateforme | https://mediaarea.net/MediaInfo | https://olanlive.github.io/revue-audio-video/#2026-12-19-mediainfo-26-12 |
 | 2026-12-19 | Whisper Transcriber Suite 2.6.0 | open-source, sous-titres, ia, gui, multiplateforme | https://whisper-transcriber-suite.com | https://olanlive.github.io/revue-audio-video/#2026-12-19-whisper-transcriber-suite-2-6-0 |

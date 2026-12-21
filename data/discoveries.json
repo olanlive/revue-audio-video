@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-21",
+    "name": "HandBrake 1.12.0",
+    "name_en": "HandBrake 1.12.0",
+    "summary": "Le transcodeur vidéo libre (GPL-2.0) avec interface graphique passe en 1.12.0 (20 déc.) : décodage matériel AMD VCN (expérimental), NVENC H.264 10 bits (Blackwell) et AV1 4K, QSV VP9, filtres vidéo BM3D/Deband, 11 filtres audio (débruitage, normalisation) et FFmpeg 9.1.",
+    "summary_en": "The open-source (GPL-2.0) GUI video transcoder hits 1.12.0 (Dec 20): experimental AMD VCN hardware decoding, NVENC H.264 10-bit (Blackwell) and AV1 4K preset, QSV VP9 encoder, BM3D/Deband video filters, 11 new audio filters (denoising, loudness) and FFmpeg 9.1.",
+    "url": "https://handbrake.fr/",
+    "tags": [
+      "open-source",
+      "encodage",
+      "ffmpeg",
+      "gui",
+      "cli",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Linuxiac — HandBrake 1.12",
+      "label_en": "Linuxiac — HandBrake 1.12",
+      "url": "https://linuxiac.com/handbrake-1-12-video-transcoder-adds-amd-hardware-decoding-11-audio-filters/"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Videomass 6.1.40",
+    "name_en": "Videomass 6.1.40",
+    "summary": "L’interface graphique libre (GPL-3.0) pour FFmpeg passe en 6.1.40 (21 déc.) : nouveau panneau Audio CUE Splitter, suffixes dynamiques ({datetime}, {uuid}…), tâches FFmpeg asynchrones sans gel de l’interface, synchronisation thème clair/sombre et protection anti-écrasement.",
+    "summary_en": "The open-source (GPL-3.0) cross-platform FFmpeg GUI reaches 6.1.40 (Dec 21): new Audio CUE Splitter panel, dynamic output suffixes ({datetime}, {uuid}…), non-blocking async FFmpeg tasks, automatic light/dark theme sync and source-file overwrite protection.",
+    "url": "https://jeanslack.github.io/Videomass/",
+    "tags": [
+      "open-source",
+      "encodage",
+      "ffmpeg",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Release GitHub — jeanslack/Videomass v6.1.40",
+      "label_en": "GitHub release — jeanslack/Videomass v6.1.40",
+      "url": "https://github.com/jeanslack/Videomass/releases/tag/v6.1.40"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Subtitle Edit 5.5.0",
+    "name_en": "Subtitle Edit 5.5.0",
+    "summary": "Sortie stable (19 déc.) de l’éditeur de sous-titres libre (MIT) après 21 bêtas et 8 RC : vignettes vidéo et pistes groupées sur la forme d’onde, édition directe dans la grille, outil d’alignement des timecodes sur les dialogues, nouveaux spectrogrammes et nOCR amélioré.",
+    "summary_en": "Stable release (Dec 19) of the open-source (MIT) subtitle editor after 21 betas and 8 RCs: video thumbnails and grouped tracks on the waveform, inline grid editing, Improve Time Codes dialogue alignment, new spectrogram styles and more accurate nOCR.",
+    "url": "https://github.com/SubtitleEdit/subtitleedit",
+    "tags": [
+      "open-source",
+      "sous-titres",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Release GitHub — SubtitleEdit/subtitleedit v5.5.0",
+      "label_en": "GitHub release — SubtitleEdit/subtitleedit v5.5.0",
+      "url": "https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "auto-editor 31.13.0",
+    "name_en": "auto-editor 31.13.0",
+    "summary": "L’outil libre (Unlicense) de dérushage automatique en ligne de commande passe en 31.13.0 (19 déc.) : arrêt sur image natif (vitesse zéro) exporté vers les logiciels de montage, sortie directe vers un dossier et analyse de mouvement ~2,7× plus rapide sur 8 cœurs.",
+    "summary_en": "The open-source (Unlicense) CLI auto-editing tool reaches 31.13.0 (Dec 19): native frame hold for zero-speed clips exported to each NLE, directory paths for --output, ~2.7x faster multi-core motion analysis (up to 8 cores) and 25% faster AAC audio analysis.",
+    "url": "https://auto-editor.com/",
+    "tags": [
+      "open-source",
+      "montage",
+      "cli",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Release GitHub — WyattBlue/auto-editor 31.13.0",
+      "label_en": "GitHub release — WyattBlue/auto-editor 31.13.0",
+      "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Qtractor 1.7.1",
+    "name_en": "Qtractor 1.7.1",
+    "summary": "Le séquenceur audio/MIDI multipiste libre (GPL-2.0) pour Linux passe en 1.7.1 (19 déc.) : conformité complète multi-bus audio VST3 et CLAP, guides visuels de gammes non chromatiques dans le piano-roll et correctifs de lecture en boucle et de stabilité VST3.",
+    "summary_en": "The open-source (GPL-2.0) Linux audio/MIDI multi-track DAW hits 1.7.1 (Dec 19): full multi-audio bus/port compliance for VST3 and CLAP plugins, visual guides for non-chromatic scales in the piano-roll, plus loop playback and VST3 stability fixes.",
+    "url": "https://qtractor.org/",
+    "tags": [
+      "open-source",
+      "audio",
+      "daw",
+      "gui"
+    ],
+    "source": {
+      "label": "LinuxMusicians — [ANN] Qtractor 1.7.1",
+      "label_en": "LinuxMusicians — [ANN] Qtractor 1.7.1",
+      "url": "https://linuxmusicians.com/viewtopic.php?p=190244#p190244"
+    }
+  },
+  {
     "date": "2026-12-19",
     "name": "ffmpegnodes 0.15.0",
     "name_en": "ffmpegnodes 0.15.0",
