@@ -1,5 +1,106 @@
 [
   {
+    "date": "2026-12-23",
+    "name": "Clypra 1.9.4",
+    "name_en": "Clypra 1.9.4",
+    "summary": "Éditeur vidéo libre (MIT) accéléré par GPU, bâti sur Rust, Tauri v2 et React 19, avec décodage d’image rapide et timeline précise à l’image. La version 1.9.4 (22 déc.) fournit des installeurs prêts à l’emploi pour Windows, macOS et Linux.",
+    "summary_en": "Open-source (MIT) GPU-accelerated video editor built with Rust, Tauri v2 and React 19, featuring fast frame decoding and a frame-accurate timeline. Version 1.9.4 (Dec 22) ships multi-platform installers for Windows, macOS and Linux.",
+    "url": "https://github.com/AIEraDev/Clypra",
+    "tags": [
+      "open-source",
+      "montage",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Topic GitHub video-editor — AIEraDev/Clypra",
+      "label_en": "GitHub topic video-editor — AIEraDev/Clypra",
+      "url": "https://github.com/topics/video-editor?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "Kinoklip 0.18.0",
+    "name_en": "Kinoklip 0.18.0",
+    "summary": "Le monteur vidéo libre Linux inspiré de DaVinci Resolve (GPL-3.0) passe en 0.18.0 (22 déc., nouvelle numérotation bêta après 1.17.3) : sous-titres locaux depuis l’audio, titres animés (lettre/mot/ligne), mixage surround 5.1 et mode clavier Vim.",
+    "summary_en": "The open-source Linux video editor inspired by DaVinci Resolve (GPL-3.0) hits 0.18.0 (Dec 22, new beta numbering after 1.17.3): local speech-to-subtitles, animated titles (by letter/word/line), 5.1 surround mixing and a Vim keyboard mode.",
+    "url": "https://seniormatt.github.io/kinoklip/",
+    "tags": [
+      "open-source",
+      "montage",
+      "sous-titres",
+      "audio",
+      "beta"
+    ],
+    "source": {
+      "label": "Topic GitHub video-editor — SeniorMatt/kinoklip",
+      "label_en": "GitHub topic video-editor — SeniorMatt/kinoklip",
+      "url": "https://github.com/topics/video-editor?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "FFmpeg-Forge Desktop 4.3",
+    "name_en": "FFmpeg-Forge Desktop 4.3",
+    "summary": "Convertisseur Windows libre (GPL-3.0) basé sur FFmpeg avec interface graphique et menu clic droit. La 4.3 (22 déc.) ajoute le moteur Forge HQ (CRF 0, CUDA/FSR 1), les profils VHS SECAM 4K et DVD→1080p, et des modèles IA de super-résolution (FlashVSR, SeedVR2).",
+    "summary_en": "Open-source (GPL-3.0) Windows FFmpeg converter with GUI and Explorer context menu. Version 4.3 (Dec 22) adds the Forge HQ engine (CRF 0, CUDA/FSR 1), VHS SECAM 4K and DVD→1080p presets, plus AI super-resolution models (FlashVSR, SeedVR2).",
+    "url": "https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop",
+    "tags": [
+      "open-source",
+      "encodage",
+      "ffmpeg",
+      "restauration",
+      "ia",
+      "gui"
+    ],
+    "source": {
+      "label": "VideoHelp — FFmpeg Forge",
+      "label_en": "VideoHelp — FFmpeg Forge",
+      "url": "https://www.videohelp.com/software/FFmpeg-Forge"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "VapourBox 1.11.0",
+    "name_en": "VapourBox 1.11.0",
+    "summary": "Interface libre (GPL-3.0) pour restaurer, désentrelacer (QTGMC) et convertir des vidéos via VapourSynth et FFmpeg sans scripts. La 1.11.0 (21 déc.) ajoute la sélection des pistes audio/sous-titres (copie, SRT, incrustation) et le maintien d’éveil en file nocturne.",
+    "summary_en": "Open-source (GPL-3.0) GUI for video restoration, QTGMC deinterlacing and conversion with VapourSynth and FFmpeg, no scripting needed. Version 1.11.0 (Dec 21) adds audio/subtitle track selection (copy, SRT, burn-in) and keeps the PC awake for overnight queues.",
+    "url": "https://github.com/StuartCameronCode/VapourBox",
+    "tags": [
+      "open-source",
+      "encodage",
+      "ffmpeg",
+      "restauration",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "VideoHelp — VapourBox",
+      "label_en": "VideoHelp — VapourBox",
+      "url": "https://www.videohelp.com/software/VapourBox"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "JamCapture 0.1.4",
+    "name_en": "JamCapture 0.1.4",
+    "summary": "Enregistreur multipiste libre (GPL-3.0) pour Linux via PipeWire et FFmpeg, piloté depuis une page web sur PC ou téléphone : capture instruments et piste d’accompagnement séparément, mixe en FLAC et découpe par morceau sans ouvrir de DAW (0.1.4, jeune projet).",
+    "summary_en": "Open-source (GPL-3.0) Linux multitrack recorder using PipeWire and FFmpeg, controlled from a phone or PC browser: records instruments and backing tracks separately, mixes to FLAC and splits by song without launching a DAW (0.1.4, early release).",
+    "url": "https://github.com/AudioLibreLab/JamCapture",
+    "tags": [
+      "open-source",
+      "audio",
+      "captation",
+      "ffmpeg",
+      "beta"
+    ],
+    "source": {
+      "label": "LinuxMusicians — JamCapture",
+      "label_en": "LinuxMusicians — JamCapture",
+      "url": "https://linuxmusicians.com/viewtopic.php?p=190332#p190332"
+    }
+  },
+  {
     "date": "2026-12-21",
     "name": "HandBrake 1.12.0",
     "name_en": "HandBrake 1.12.0",

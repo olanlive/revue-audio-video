@@ -7,6 +7,11 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-23 | Clypra 1.9.4 | open-source, montage, gui, multiplateforme | https://github.com/AIEraDev/Clypra | https://olanlive.github.io/revue-audio-video/#2026-12-23-clypra-1-9-4 |
+| 2026-12-23 | Kinoklip 0.18.0 | open-source, montage, sous-titres, audio, beta | https://seniormatt.github.io/kinoklip/ | https://olanlive.github.io/revue-audio-video/#2026-12-23-kinoklip-0-18-0 |
+| 2026-12-23 | FFmpeg-Forge Desktop 4.3 | open-source, encodage, ffmpeg, restauration, ia, gui | https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop | https://olanlive.github.io/revue-audio-video/#2026-12-23-ffmpeg-forge-desktop-4-3 |
+| 2026-12-23 | VapourBox 1.11.0 | open-source, encodage, ffmpeg, restauration, gui, multiplateforme | https://github.com/StuartCameronCode/VapourBox | https://olanlive.github.io/revue-audio-video/#2026-12-23-vapourbox-1-11-0 |
+| 2026-12-23 | JamCapture 0.1.4 | open-source, audio, captation, ffmpeg, beta | https://github.com/AudioLibreLab/JamCapture | https://olanlive.github.io/revue-audio-video/#2026-12-23-jamcapture-0-1-4 |
 | 2026-12-21 | HandBrake 1.12.0 | open-source, encodage, ffmpeg, gui, cli, multiplateforme | https://handbrake.fr/ | https://olanlive.github.io/revue-audio-video/#2026-12-21-handbrake-1-12-0 |
 | 2026-12-21 | Videomass 6.1.40 | open-source, encodage, ffmpeg, gui, multiplateforme | https://jeanslack.github.io/Videomass/ | https://olanlive.github.io/revue-audio-video/#2026-12-21-videomass-6-1-40 |
 | 2026-12-21 | Subtitle Edit 5.5.0 | open-source, sous-titres, gui, multiplateforme | https://github.com/SubtitleEdit/subtitleedit | https://olanlive.github.io/revue-audio-video/#2026-12-21-subtitle-edit-5-5-0 |

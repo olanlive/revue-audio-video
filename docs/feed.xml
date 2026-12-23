@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-audio-video/</link>
     <description>Veille logiciels, solutions et add-ons audio &amp; vidéo — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Clypra 1.9.4</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-23-clypra-1-9-4</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-23-clypra-1-9-4</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Éditeur vidéo libre (MIT) accéléré par GPU, bâti sur Rust, Tauri v2 et React 19, avec décodage d’image rapide et timeline précise à l’image. La version 1.9.4 (22 déc.) fournit des installeurs prêts à l’emploi pour Windows, macOS et Linux.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>Kinoklip 0.18.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-23-kinoklip-0-18-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-23-kinoklip-0-18-0</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Le monteur vidéo libre Linux inspiré de DaVinci Resolve (GPL-3.0) passe en 0.18.0 (22 déc., nouvelle numérotation bêta après 1.17.3) : sous-titres locaux depuis l’audio, titres animés (lettre/mot/ligne), mixage surround 5.1 et mode clavier Vim.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>sous-titres</category>
+      <category>audio</category>
+      <category>beta</category>
+    </item>
+    <item>
+      <title>FFmpeg-Forge Desktop 4.3</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-23-ffmpeg-forge-desktop-4-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-23-ffmpeg-forge-desktop-4-3</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Convertisseur Windows libre (GPL-3.0) basé sur FFmpeg avec interface graphique et menu clic droit. La 4.3 (22 déc.) ajoute le moteur Forge HQ (CRF 0, CUDA/FSR 1), les profils VHS SECAM 4K et DVD→1080p, et des modèles IA de super-résolution (FlashVSR, SeedVR2).</description>
+      <category>open-source</category>
+      <category>encodage</category>
+      <category>ffmpeg</category>
+      <category>restauration</category>
+      <category>ia</category>
+      <category>gui</category>
+    </item>
+    <item>
+      <title>VapourBox 1.11.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-23-vapourbox-1-11-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-23-vapourbox-1-11-0</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Interface libre (GPL-3.0) pour restaurer, désentrelacer (QTGMC) et convertir des vidéos via VapourSynth et FFmpeg sans scripts. La 1.11.0 (21 déc.) ajoute la sélection des pistes audio/sous-titres (copie, SRT, incrustation) et le maintien d’éveil en file nocturne.</description>
+      <category>open-source</category>
+      <category>encodage</category>
+      <category>ffmpeg</category>
+      <category>restauration</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>JamCapture 0.1.4</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-23-jamcapture-0-1-4</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-23-jamcapture-0-1-4</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Enregistreur multipiste libre (GPL-3.0) pour Linux via PipeWire et FFmpeg, piloté depuis une page web sur PC ou téléphone : capture instruments et piste d’accompagnement séparément, mixe en FLAC et découpe par morceau sans ouvrir de DAW (0.1.4, jeune projet).</description>
+      <category>open-source</category>
+      <category>audio</category>
+      <category>captation</category>
+      <category>ffmpeg</category>
+      <category>beta</category>
+    </item>
     <item>
       <title>HandBrake 1.12.0</title>
       <link>https://olanlive.github.io/revue-audio-video/#2026-12-21-handbrake-1-12-0</link>
@@ -1052,60 +1113,6 @@
       <category>montage</category>
       <category>etalonnage</category>
       <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>EverLive 1.2.2</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-28-everlive-1-2-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-28-everlive-1-2-2</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Pilote libre en espace utilisateur pour la carte de capture AVerMedia Live Gamer 4K (GC573) sous Linux. La branche 1.2 ajoute une webcam virtuelle pour OBS/Discord, un mode Studio sans fenêtre pour PC de stream et le décodage Dolby Digital/DTS 5.1.</description>
-      <category>open-source</category>
-      <category>captation</category>
-      <category>streaming</category>
-      <category>gui</category>
-    </item>
-    <item>
-      <title>Broadcast Box 2.0.2 (serveur WHIP)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-28-broadcast-box-2-0-2-serveur-whip</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-28-broadcast-box-2-0-2-serveur-whip</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Petit serveur WebRTC auto-hébergeable (MIT) : OBS ou FFmpeg y envoient en WHIP et les spectateurs regardent dans le navigateur avec moins d'une seconde de latence. Idéal pour partager un écran net à la place du partage flou du navigateur.</description>
-      <category>open-source</category>
-      <category>streaming</category>
-      <category>ffmpeg</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>Sonix Studio 0.9.167</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-28-sonix-studio-0-9-167</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-28-sonix-studio-0-9-167</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Nouvelle STAN native Linux en Rust (GPL-3.0), façon FL Studio : rack de canaux, piano roll, mixeur à bus, hôte VST3/CLAP/VST2, en un seul binaire (.deb, .rpm, AppImage). Un assistant IA optionnel, avec votre propre clé d'API, pose un beat à partir d'une phrase.</description>
-      <category>open-source</category>
-      <category>audio</category>
-      <category>daw</category>
-      <category>beta</category>
-    </item>
-    <item>
-      <title>Vegas Pro 2027</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-27-vegas-pro-2027</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-27-vegas-pro-2027</guid>
-      <pubDate>Tue, 27 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Le monteur de Boris FX refait sa gestion couleur : il lit les métadonnées Log/HDR/SDR à l'import et convertit au GPU dans une timeline unique. Aussi : AI Quick Mask, sous-titres revus et export matériel AVC/HEVC 4:2:2. Abonnement ou licence perpétuelle.</description>
-      <category>payant</category>
-      <category>montage</category>
-      <category>etalonnage</category>
-      <category>sous-titres</category>
-    </item>
-    <item>
-      <title>Paperwolf Studio (plugins DaVinci Resolve)</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-27-paperwolf-studio-plugins-davinci-resolve</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-27-paperwolf-studio-plugins-davinci-resolve</guid>
-      <pubDate>Tue, 27 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Huit plugins OpenFX pour Resolve 20+ (Edit, Cut, Color, Fusion) : suivi de blobs avec incrustations (TRACE), image en caractères (GLYPH), datamoshing (MELT), looks caméscope, bougé caméra… Mac Apple Silicon, essai gratuit, dès 39 € en licence perpétuelle.</description>
-      <category>payant</category>
-      <category>montage</category>
-      <category>etalonnage</category>
     </item>
   </channel>
 </rss>
