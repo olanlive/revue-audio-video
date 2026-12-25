@@ -7,6 +7,12 @@ Hors périmètre (voir `olanlive/revue-oss-3d`) : 3D, VFX, compositing, rendu, m
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-25 | HyperFrames 0.10.70 | open-source, montage, ia, gui, cli, multiplateforme | https://github.com/heygen-com/hyperframes | https://olanlive.github.io/revue-audio-video/#2026-12-25-hyperframes-0-10-70 |
+| 2026-12-25 | AutoClip 1.8.2 | open-source, montage, sous-titres, ia, gui, multiplateforme | https://github.com/zhouxiaoka/autoclip | https://olanlive.github.io/revue-audio-video/#2026-12-25-autoclip-1-8-2 |
+| 2026-12-25 | VidControl 3.3.0 | gratuit, encodage, ffmpeg, sous-titres, gui | https://vidctrl.de/ | https://olanlive.github.io/revue-audio-video/#2026-12-25-vidcontrol-3-3-0 |
+| 2026-12-25 | AvsPmod 2.8.0.0 | open-source, montage, encodage, gui | https://github.com/gispos/AvsPmod | https://olanlive.github.io/revue-audio-video/#2026-12-25-avspmod-2-8-0-0 |
+| 2026-12-25 | Mimi 1.8.9 | open-source, sous-titres, audio, gui, multiplateforme | https://github.com/yuxino/Mimi | https://olanlive.github.io/revue-audio-video/#2026-12-25-mimi-1-8-9 |
+| 2026-12-25 | OBS Background Removal 2.1.0 | open-source, captation, streaming, ia, multiplateforme | https://github.com/royshil/obs-backgroundremoval | https://olanlive.github.io/revue-audio-video/#2026-12-25-obs-background-removal-2-1-0 |
 | 2026-12-23 | Clypra 1.9.4 | open-source, montage, gui, multiplateforme | https://github.com/AIEraDev/Clypra | https://olanlive.github.io/revue-audio-video/#2026-12-23-clypra-1-9-4 |
 | 2026-12-23 | Kinoklip 0.18.0 | open-source, montage, sous-titres, audio, beta | https://seniormatt.github.io/kinoklip/ | https://olanlive.github.io/revue-audio-video/#2026-12-23-kinoklip-0-18-0 |
 | 2026-12-23 | FFmpeg-Forge Desktop 4.3 | open-source, encodage, ffmpeg, restauration, ia, gui | https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop | https://olanlive.github.io/revue-audio-video/#2026-12-23-ffmpeg-forge-desktop-4-3 |

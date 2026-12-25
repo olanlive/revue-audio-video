@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-25",
+    "name": "HyperFrames 0.10.70",
+    "name_en": "HyperFrames 0.10.70",
+    "summary": "Éditeur vidéo IA open source (Apache-2.0, appli Studio + CLI, HTML vers MP4) pilotable par agents. La 0.10.70 (25 déc.) ajoute le rendu en arrière-plan (`render --background`), supprime les écrans noirs sur coupes rognées et détaille les médias manquants.",
+    "summary_en": "Open-source AI video editor (Apache-2.0, Studio app + CLI, HTML to MP4) controllable by AI agents. Version 0.10.70 (Dec 25) adds background CLI rendering (`render --background`), fixes black frames on trimmed cuts and reports missing media.",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "tags": [
+      "open-source",
+      "montage",
+      "ia",
+      "gui",
+      "cli",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Topic GitHub video-editor — heygen-com/hyperframes",
+      "label_en": "GitHub topic video-editor — heygen-com/hyperframes",
+      "url": "https://github.com/topics/video-editor?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "AutoClip 1.8.2",
+    "name_en": "AutoClip 1.8.2",
+    "summary": "Outil desktop libre (MIT, local-first + MCP) qui découpe des vidéos longues en clips courts sous-titrés. La 1.8.2 (23 déc.) unifie le recadrage automatique (`ShotFramingSolver`), affine les sous-titres par phrase et accélère les rendus animés denses de 3× à 8×.",
+    "summary_en": "Open-source desktop tool (MIT, local-first + MCP) that turns long videos into subtitled short clips. Version 1.8.2 (Dec 23) unifies auto-framing (`ShotFramingSolver`), refines sentence-level subtitle cuts and speeds up dense animated renders 3x–8x.",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "tags": [
+      "open-source",
+      "montage",
+      "sous-titres",
+      "ia",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Topic GitHub subtitles — zhouxiaoka/autoclip",
+      "label_en": "GitHub topic subtitles — zhouxiaoka/autoclip",
+      "url": "https://github.com/topics/subtitles?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "VidControl 3.3.0",
+    "name_en": "VidControl 3.3.0",
+    "summary": "Boîte à outils Windows portable et gratuite (non libre) basée sur FFmpeg : encodage en lots, dossiers surveillés, OCR et studio visuel de sous-titres ASS. La 3.3.0 (24 déc.) ajoute l’interface en français, espagnol et chinois simplifié.",
+    "summary_en": "Free (closed-source) portable Windows FFmpeg toolbox for batch encoding, watch folders, subtitle OCR and visual ASS typesetting. Version 3.3.0 (Dec 24) adds French, Spanish and Simplified Chinese interface languages.",
+    "url": "https://vidctrl.de/",
+    "tags": [
+      "gratuit",
+      "encodage",
+      "ffmpeg",
+      "sous-titres",
+      "gui"
+    ],
+    "source": {
+      "label": "VideoHelp — VidControl 3.3.0",
+      "label_en": "VideoHelp — VidControl 3.3.0",
+      "url": "https://www.videohelp.com/software/VidControl"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "AvsPmod 2.8.0.0",
+    "name_en": "AvsPmod 2.8.0.0",
+    "summary": "Éditeur libre (GPL-2.0, Windows) de scripts AviSynth avec aperçu image par image et curseurs temps réel. La 2.8.0.0 (24 déc.) active le thème sombre par défaut, revoit le thread de lecture (plus rapide en SD) et rouvre les derniers onglets.",
+    "summary_en": "Open-source (GPL-2.0, Windows) AviSynth script editor with frame-by-frame preview and live sliders. Version 2.8.0.0 (Dec 24) enables dark mode by default, reworks the playback thread for faster SD preview and can reopen the last tabs.",
+    "url": "https://github.com/gispos/AvsPmod",
+    "tags": [
+      "open-source",
+      "montage",
+      "encodage",
+      "gui"
+    ],
+    "source": {
+      "label": "VideoHelp — AvsPmod 2.8.0.0",
+      "label_en": "VideoHelp — AvsPmod 2.8.0.0",
+      "url": "https://www.videohelp.com/software/AvsP"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Mimi 1.8.9",
+    "name_en": "Mimi 1.8.9",
+    "summary": "Application libre (MIT) qui transcrit et traduit en direct l’audio système ou le micro en sous-titres. La 1.8.9 (25 déc.) porte l’enregistrement desktop multipiste (système + micro séparés) à 1 GiB par session avec export WAV à faible empreinte mémoire.",
+    "summary_en": "Open-source (MIT) app turning computer or microphone audio into live translated subtitles. Version 1.8.9 (Dec 25) raises desktop multitrack recording (separate system + mic tracks) to 1 GiB per session with low-memory WAV export.",
+    "url": "https://github.com/yuxino/Mimi",
+    "tags": [
+      "open-source",
+      "sous-titres",
+      "audio",
+      "gui",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Topic GitHub subtitles — yuxino/Mimi",
+      "label_en": "GitHub topic subtitles — yuxino/Mimi",
+      "url": "https://github.com/topics/subtitles?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "OBS Background Removal 2.1.0",
+    "name_en": "OBS Background Removal 2.1.0",
+    "summary": "Plugin OBS Studio libre (GPL-3.0, Windows/macOS/Linux) pour détourer ou remplacer l’arrière-plan d’une webcam sans fond vert. La 2.1.0 (20 déc.) est la première version stable de la branche v2, avec stabilité et accélération GPU nettement améliorées.",
+    "summary_en": "Open-source (GPL-3.0, Windows/macOS/Linux) OBS Studio plugin to remove or replace webcam backgrounds without a green screen. Version 2.1.0 (Dec 20) is the first stable v2 release, with significantly improved stability and GPU support.",
+    "url": "https://github.com/royshil/obs-backgroundremoval",
+    "tags": [
+      "open-source",
+      "captation",
+      "streaming",
+      "ia",
+      "multiplateforme"
+    ],
+    "source": {
+      "label": "Topic GitHub obs-plugin — royshil/obs-backgroundremoval",
+      "label_en": "GitHub topic obs-plugin — royshil/obs-backgroundremoval",
+      "url": "https://github.com/topics/obs-plugin?o=desc&s=updated"
+    }
+  },
+  {
     "date": "2026-12-23",
     "name": "Clypra 1.9.4",
     "name_en": "Clypra 1.9.4",

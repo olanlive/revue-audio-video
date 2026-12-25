@@ -5,8 +5,81 @@
     <link>https://olanlive.github.io/revue-audio-video/</link>
     <description>Veille logiciels, solutions et add-ons audio &amp; vidéo — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-audio-video/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HyperFrames 0.10.70</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-25-hyperframes-0-10-70</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-25-hyperframes-0-10-70</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Éditeur vidéo IA open source (Apache-2.0, appli Studio + CLI, HTML vers MP4) pilotable par agents. La 0.10.70 (25 déc.) ajoute le rendu en arrière-plan (`render --background`), supprime les écrans noirs sur coupes rognées et détaille les médias manquants.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>ia</category>
+      <category>gui</category>
+      <category>cli</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>AutoClip 1.8.2</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-25-autoclip-1-8-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-25-autoclip-1-8-2</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Outil desktop libre (MIT, local-first + MCP) qui découpe des vidéos longues en clips courts sous-titrés. La 1.8.2 (23 déc.) unifie le recadrage automatique (`ShotFramingSolver`), affine les sous-titres par phrase et accélère les rendus animés denses de 3× à 8×.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>sous-titres</category>
+      <category>ia</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>VidControl 3.3.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-25-vidcontrol-3-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-25-vidcontrol-3-3-0</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Boîte à outils Windows portable et gratuite (non libre) basée sur FFmpeg : encodage en lots, dossiers surveillés, OCR et studio visuel de sous-titres ASS. La 3.3.0 (24 déc.) ajoute l’interface en français, espagnol et chinois simplifié.</description>
+      <category>gratuit</category>
+      <category>encodage</category>
+      <category>ffmpeg</category>
+      <category>sous-titres</category>
+      <category>gui</category>
+    </item>
+    <item>
+      <title>AvsPmod 2.8.0.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-25-avspmod-2-8-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-25-avspmod-2-8-0-0</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Éditeur libre (GPL-2.0, Windows) de scripts AviSynth avec aperçu image par image et curseurs temps réel. La 2.8.0.0 (24 déc.) active le thème sombre par défaut, revoit le thread de lecture (plus rapide en SD) et rouvre les derniers onglets.</description>
+      <category>open-source</category>
+      <category>montage</category>
+      <category>encodage</category>
+      <category>gui</category>
+    </item>
+    <item>
+      <title>Mimi 1.8.9</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-25-mimi-1-8-9</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-25-mimi-1-8-9</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Application libre (MIT) qui transcrit et traduit en direct l’audio système ou le micro en sous-titres. La 1.8.9 (25 déc.) porte l’enregistrement desktop multipiste (système + micro séparés) à 1 GiB par session avec export WAV à faible empreinte mémoire.</description>
+      <category>open-source</category>
+      <category>sous-titres</category>
+      <category>audio</category>
+      <category>gui</category>
+      <category>multiplateforme</category>
+    </item>
+    <item>
+      <title>OBS Background Removal 2.1.0</title>
+      <link>https://olanlive.github.io/revue-audio-video/#2026-12-25-obs-background-removal-2-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-12-25-obs-background-removal-2-1-0</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Plugin OBS Studio libre (GPL-3.0, Windows/macOS/Linux) pour détourer ou remplacer l’arrière-plan d’une webcam sans fond vert. La 2.1.0 (20 déc.) est la première version stable de la branche v2, avec stabilité et accélération GPU nettement améliorées.</description>
+      <category>open-source</category>
+      <category>captation</category>
+      <category>streaming</category>
+      <category>ia</category>
+      <category>multiplateforme</category>
+    </item>
     <item>
       <title>Clypra 1.9.4</title>
       <link>https://olanlive.github.io/revue-audio-video/#2026-12-23-clypra-1-9-4</link>
@@ -1046,72 +1119,6 @@
       <category>freemium</category>
       <category>audio</category>
       <category>daw</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>auto-editor 31.8.0</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-30-auto-editor-31-8-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-30-auto-editor-31-8-0</guid>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Montage automatique en ligne de commande : coupe les silences et temps morts, puis exporte vers Premiere, Resolve, Shotcut ou Kdenlive. La 31.8.0 (30 oct) ajoute l’incrustation de sous-titres SRT/ASS, du texte, des rotations et des exports jusqu’à 1,6× plus rapides.</description>
-      <category>open-source</category>
-      <category>montage</category>
-      <category>cli</category>
-      <category>sous-titres</category>
-    </item>
-    <item>
-      <title>AviSynth+ 3.7.6</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-30-avisynth-3-7-6</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-30-avisynth-3-7-6</guid>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Le serveur d’images scriptable (GPL-2.0) qui sert de banc de filtrage avant l’encodage revient après 18 mois : la 3.7.6 (29 oct) ajoute l’accélération NEON pour ARM64, de nouveaux formats YUV et de nombreux correctifs ; installeurs Windows et macOS.</description>
-      <category>open-source</category>
-      <category>encodage</category>
-      <category>cli</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>OBS Studio 33.0.1</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-30-obs-studio-33-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-30-obs-studio-33-0-1</guid>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Premier correctif d’OBS 33 (29 oct) : fin des plantages et blocages à la connexion Twitch et YouTube, plugins de nouveau chargés en Flatpak et fuite mémoire du diaporama d’images corrigée. À installer si la 33.0 vous a posé souci.</description>
-      <category>open-source</category>
-      <category>captation</category>
-      <category>streaming</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>FilmCraft 0.14.0</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-29-filmcraft-0-14-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-29-filmcraft-0-14-0</guid>
-      <pubDate>Thu, 29 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Le monteur libre en Rust (déjà vu le 26 oct) passe en 0.14.0 (28 oct) : le mode Trim taille enfin son et image liés ensemble (Alt pour un seul côté), il lit le QuickTime non compressé (v210, 2vuy) et son interface est désormais entièrement traduite en français.</description>
-      <category>open-source</category>
-      <category>montage</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>Cap 0.6.2</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-29-cap-0-6-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-29-cap-0-6-2</guid>
-      <pubDate>Thu, 29 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Alternative libre (AGPL-3.0) à Loom pour enregistrer écran et webcam puis monter dans la foulée. La 0.6.2 (28 oct) ajoute un export MP4 jusqu'à 2,8× plus rapide, la capture d'une seule fenêtre, des fondus entre clips et une interface en français.</description>
-      <category>open-source</category>
-      <category>captation</category>
-      <category>montage</category>
-      <category>sous-titres</category>
-      <category>multiplateforme</category>
-    </item>
-    <item>
-      <title>DaVinci Resolve 21.1.2</title>
-      <link>https://olanlive.github.io/revue-audio-video/#2026-10-28-davinci-resolve-21-1-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-audio-video/#2026-10-28-davinci-resolve-21-1-2</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Mise à jour gratuite du monteur-étalonneur de Blackmagic : sélection des points de montage revue (trim dynamique au lasso), OGraf jusqu'à 4× plus fluide et enfin OGraf/Lottie sous Linux, API de script élargie. Attention : un projet ouvert en 21.1.2 ne rouvre plus en 20.3.2.</description>
-      <category>freemium</category>
-      <category>montage</category>
-      <category>etalonnage</category>
       <category>multiplateforme</category>
     </item>
   </channel>
